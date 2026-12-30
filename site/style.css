@@ -235,3 +235,21 @@ button:disabled {
     font-size: .9rem;
   }
 }
+.front {
+  margin-bottom: 2.5rem;
+}
+.front nav {
+  color: var(--rust);
+}
+@media (max-width: 430px) {
+  .front figcaption {
+    gap: .35rem;
+  }
+  .front nav {
+    gap: .65rem;
+  }
+  .front figcaption i {
+    margin-left: .3rem;
+    font-size: 1rem;
+  }
+}

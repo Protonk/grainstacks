@@ -3,27 +3,50 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grainstacks · Three paintings in oil</title>
+  <meta name="description" content="Three paintings of a remembered field in the south of France.">
+  <meta property="og:title" content="Grainstacks">
+  <meta property="og:description" content="Three paintings in oil">
+  <meta property="og:image" content="https://protonk.github.io/grainstacks/plates/3.jpg">
+  <meta property="og:image:alt"
+    content="The long way home. A single round bale in a harvested field.">
   <link rel="stylesheet" href="style.css">
   <header class="bar">
     <h1>Grainstacks</h1>
     <p>Three paintings in oil</p>
   </header>
   <main class="gallery">
-    <figure
-      id="milk"><a href="look.html?work=1"><img width="1440" height="1080" src="plates/1.jpg" alt="A buttery round bale against a long expanse of milky blue. A white wall passes under the trees."></a>
-<figcaption><span><span class="label">I</span> <i>Milk</i></span><a class="label" href="look.html?work=1">Look closer</a></figcaption></figure>
-    <figure
-      id="turn"><a href="look.html?work=2"><img width="1440" height="1080" src="plates/2.jpg" alt="Short strokes turn in the sunlit end of the bale. The field, sky and leaves seem to move around it."></a>
-<figcaption><span><span class="label">II</span> <i>The turn</i></span><a class="label" href="look.html?work=2">Look closer</a></figcaption></figure>
-    <figure
-      id="road"><a href="look.html?work=3"><img width="1440" height="1080" src="plates/3.jpg" alt="A dark plum shadow, broad swipes of ochre stubble and an emphatic blue sky above the same field."></a>
-<figcaption><span><span class="label">III</span> <i>The long way home</i></span><a class="label" href="look.html?work=3">Look closer</a></figcaption></figure>
+    <figure class="front">
+      <a
+        href="look.html?work=3"><img width="1440" height="1080" src="plates/3.jpg" alt="The sunlit end of a round bale against a blue sky. A low white wall runs under the eucalyptus trees."></a>
+      <figcaption>
+        <span><span class="label">III</span> <i>The long way home</i></span>
+        <nav><a href="paintings/index.html">All three</a><a href="look.html?work=3">Full view</a></nav>
+      </figcaption>
+    </figure>
     <article>
-      <p>From here you could almost reach the straw. Walk down to the wall and the ground would give way under you twice, once just beyond the bale and again in the shade of the trees.</p>
-      <p>There’s a little of the field you can’t see. I think that’s where the path goes.</p>
+      <section id="memory">
+        <h2>0. A memory</h2>
+        <p>There is a painting I remember seeing when I was younger. I have been unable to locate it.</p>
+        <p>Somewhere in the south of France, well inland, there is a harvested field on a gently rolling hill. A single large cylindrical bale of hay lies on its side.</p>
+        <p>We are looking obliquely into the circular end of the bale. The end faces us and catches the sun. We can see the curved surface receding away from us to the right, in considerably less light. The hay is a warm, buttery yellow with an enormous amount of internal variation.</p>
+        <p>There is a great deal of blue sky. A particularly beautiful, somewhat milky blue. It is a warm day.</p>
+        <p>Keep a low, sun-bleached white wall toward the lower right of the painting. Put some eucalyptus trees in the distance. Give some thought to the peculiar disposition of their leaves and the way their crowns admit the sky.</p>
+        <p>The hill should play a small trick on us. It should be possible to entertain two quite reasonable opinions about how large the bale is and how far we are from it. A large bale on a rolling hill or a smaller bale on a little rise quite close to us. Neither interpretation should require an extraordinary bale.</p>
+        <p>I don’t remember whether the bale breaks the horizon. You may discover a good reason to have it do so.</p>
+        <p>Give us a plausible place to stand. I’d like to be able to walk around this field in my imagination.</p>
+      </section>
+      <section id="paintings">
+        <h2>1. Paintings</h2>
+        <p>One composition. Three paintings.</p>
+        <p><a href="paintings/index.html">See the paintings together</a></p>
+      </section>
+      <section id="studio">
+        <h2>2. Studio</h2>
+        <nav><a href="studio/index.html">Sittings and casts</a><a href="studio/sources.html">Looking books</a><a href="?touches">Touches</a></nav>
+      </section>
     </article>
   </main>
-  <footer><span>Grainstacks &nbsp; / &nbsp; 2026</span><a href="studio/index.html">In the studio</a></footer>
+  <footer><a href="https://github.com/Protonk/grainstacks">Grainstacks on GitHub</a></footer>
   <script type="module">
   if (new URLSearchParams(location.search).has('touches')) import('./studio/touches.js')
   </script>

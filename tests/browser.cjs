@@ -11,9 +11,18 @@ const { webkit } = require('playwright'), assert = require('node:assert/strict')
       if (r.status() >= 400) errors.push(r.url())
     })
     p.setDefaultTimeout(12000)
-    const url = 'http://127.0.0.1:8235/'
+    const url = process.env.GALLERY_URL || 'http://127.0.0.1:8235/'
     await p.goto(url)
     if (process.env.PROOFS) await p.screenshot({ path: '.neighbors/door.png' })
+    assert.equal(await p.locator('figure img').count(), 1)
+    assert.equal(await p.locator('figure img').getAttribute('src'), 'plates/3.jpg')
+    await p.locator('figure img').click()
+    await p.locator('#work').evaluate((i) => i.decode())
+    assert.equal(await p.locator('#work').getAttribute('src'), 'plates/3oil.jpg')
+    await p.locator('.brand').click()
+    await p.getByRole('link', { name: 'See the paintings together' }).click()
+    assert.equal(await p.locator('figure img').count(), 3)
+    assert.equal(await p.locator('article').count(), 0)
     assert(
       await p.evaluate(() => Array.from(document.images).every((im) => im.naturalWidth === 1440)),
     )

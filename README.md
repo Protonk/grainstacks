@@ -2,7 +2,7 @@
 
 _Three paintings in oil._
 
-[![The turn](site/plates/2.jpg)](site/plates/2oil.jpg)
+[![The long way home](site/plates/3.jpg)](https://protonk.github.io/grainstacks/)
 
 [**I · Milk**](site/plates/1oil.jpg) · [**II · The turn**](site/plates/2oil.jpg) ·
 [**III · The long way home**](site/plates/3oil.jpg)
@@ -12,13 +12,17 @@ pictures are finished.
 
 ## Visit
 
-Open [the gallery](site/index.html) or serve the site locally for the complete studio.
+[Visit Grainstacks](https://protonk.github.io/grainstacks/) ·
+[See the paintings together](https://protonk.github.io/grainstacks/paintings/)
+
+For a local visit, serve the site from this checkout.
 
 ```sh
 python3 -m http.server 8617 --bind 127.0.0.1 --directory site
 ```
 
-[The paintings](http://127.0.0.1:8617/) · [At the turn](http://127.0.0.1:8617/look.html?work=2) ·
+[The paintings](http://127.0.0.1:8617/paintings/) ·
+[At the turn](http://127.0.0.1:8617/look.html?work=2) ·
 [Plaster](http://127.0.0.1:8617/look.html?work=2&cast) · [Sittings](http://127.0.0.1:8617/studio/) ·
 [Looking books](http://127.0.0.1:8617/studio/sources.html) ·
 [Touches](http://127.0.0.1:8617/?touches)
