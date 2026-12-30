@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grainstacks</title>
+  <link rel="stylesheet" href="style.css">
+  <body class="viewer">
+    <div class="bar">
+      <a class="brand" href="index.html">Grainstacks</a>
+      <nav
+        aria-label="Painting"><button data-id="1">I</button><button data-id="2">II</button><button data-id="3">III</button><span id="caption"></span></nav>
+      <nav
+        aria-label="Scale"><button id="less" aria-label="Step back">−</button><button id="fit">Fit</button><button id="actual">1:1</button><button id="more" aria-label="Step closer">+</button><a id="file" href="plates/1oil.jpg">JPEG</a></nav>
+    </div>
+    <div
+      id="frame"><img id="work" draggable="false" alt="A single sunlit bale on the crest of a harvested field, with eucalyptus trees and a low white wall"></div>
+    <script defer src="look.js"></script>
+  </body>
+</html>

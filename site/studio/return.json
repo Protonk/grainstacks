@@ -1,0 +1,503 @@
+{
+  "example": "room tuning 116 gain 1 yield 0.28 skin 38 set 100\nplayers pace 16 ring 1 voices 2 arrive 0\nhear brush\nbrush 89 blue 0.8 1\ndraw 26 104 374 126 42\nwait 13\nbrush 48 butter 0.12 1\ndraw 348 104 28 162 42 skip\nwipe\nwait 17\nbrush 22 chalk 0.48 0.94\ndraw 70 168 319 65 51\nstop 145",
+  "stats": {
+    "paint": 22928.755789982417,
+    "lift": 1361.496459509743,
+    "moved": 644.3837882730872,
+    "catches": 5,
+    "notes": 12,
+    "answers": 10,
+    "max": 0.564451460059165
+  },
+  "trace": [
+    {
+      "t": 2,
+      "what": "catch",
+      "by": "brush",
+      "drag": 0.1527795040452023
+    },
+    {
+      "t": 2,
+      "what": "commit",
+      "by": "copper",
+      "hz": 110,
+      "start": 7,
+      "decided": 2,
+      "meant": 0.52
+    },
+    {
+      "t": 2,
+      "what": "commit",
+      "by": "gut",
+      "hz": 220,
+      "start": 10,
+      "decided": 2,
+      "meant": 0.71
+    },
+    {
+      "t": 4,
+      "what": "hear",
+      "by": "copper",
+      "who": "brush",
+      "at": 2,
+      "heard": 4,
+      "late": -5,
+      "next": 21.4
+    },
+    {
+      "t": 5,
+      "what": "hear",
+      "by": "gut",
+      "who": "brush",
+      "at": 2,
+      "heard": 5,
+      "late": -8.000000000000004,
+      "next": 31.28
+    },
+    {
+      "t": 7,
+      "what": "sound",
+      "by": "copper",
+      "hz": 110,
+      "start": 7,
+      "decided": 2,
+      "meant": 0.52
+    },
+    {
+      "t": 10,
+      "what": "hear",
+      "by": "gut",
+      "who": "copper",
+      "at": 7,
+      "heard": 10,
+      "late": -0.9840000000000018,
+      "next": 31.093040000000002
+    },
+    {
+      "t": 10,
+      "what": "sound",
+      "by": "gut",
+      "hz": 220,
+      "start": 10,
+      "decided": 2,
+      "meant": 0.71
+    },
+    {
+      "t": 12,
+      "what": "hear",
+      "by": "copper",
+      "who": "gut",
+      "at": 10,
+      "heard": 12,
+      "late": 4.260000000000002,
+      "next": 22.2094
+    },
+    {
+      "t": 17,
+      "what": "rest",
+      "by": "copper"
+    },
+    {
+      "t": 23,
+      "what": "commit",
+      "by": "gut",
+      "hz": 196,
+      "start": 31,
+      "decided": 23,
+      "meant": 0.71
+    },
+    {
+      "t": 31,
+      "what": "sound",
+      "by": "gut",
+      "hz": 196,
+      "start": 31,
+      "decided": 23,
+      "meant": 0.71
+    },
+    {
+      "t": 33,
+      "what": "hear",
+      "by": "copper",
+      "who": "gut",
+      "at": 31,
+      "heard": 33,
+      "late": -7.159080000000003,
+      "next": 38
+    },
+    {
+      "t": 33,
+      "what": "commit",
+      "by": "copper",
+      "hz": 165,
+      "start": 38,
+      "decided": 33,
+      "meant": 0.52
+    },
+    {
+      "t": 38,
+      "what": "sound",
+      "by": "copper",
+      "hz": 165,
+      "start": 38,
+      "decided": 33,
+      "meant": 0.52
+    },
+    {
+      "t": 41,
+      "what": "lift",
+      "by": "brush",
+      "fraction": 1
+    },
+    {
+      "t": 41,
+      "what": "hear",
+      "by": "gut",
+      "who": "copper",
+      "at": 38,
+      "heard": 41,
+      "late": 6.991535948429085,
+      "next": 55.65051983020153
+    },
+    {
+      "t": 48,
+      "what": "commit",
+      "by": "copper",
+      "hz": 147,
+      "start": 53,
+      "decided": 48,
+      "meant": 0.52
+    },
+    {
+      "t": 48,
+      "what": "rest",
+      "by": "gut"
+    },
+    {
+      "t": 53,
+      "what": "sound",
+      "by": "copper",
+      "hz": 147,
+      "start": 53,
+      "decided": 48,
+      "meant": 0.52
+    },
+    {
+      "t": 55,
+      "what": "catch",
+      "by": "brush",
+      "drag": 0.20415153804329259
+    },
+    {
+      "t": 56,
+      "what": "hear",
+      "by": "gut",
+      "who": "copper",
+      "at": 53,
+      "heard": 56,
+      "late": -2.643398755742261,
+      "next": 79.11080965821961
+    },
+    {
+      "t": 57,
+      "what": "hear",
+      "by": "copper",
+      "who": "brush",
+      "at": 55,
+      "heard": 57,
+      "late": 1.5932820875900013,
+      "next": 69.52278937010595
+    },
+    {
+      "t": 58,
+      "what": "hear",
+      "by": "gut",
+      "who": "brush",
+      "at": 55,
+      "heard": 58,
+      "late": -0.4279067548331881,
+      "next": 78.97387949667299
+    },
+    {
+      "t": 65,
+      "what": "commit",
+      "by": "copper",
+      "hz": 110,
+      "start": 70,
+      "decided": 65,
+      "meant": 0.52
+    },
+    {
+      "t": 70,
+      "what": "sound",
+      "by": "copper",
+      "hz": 110,
+      "start": 70,
+      "decided": 65,
+      "meant": 0.52
+    },
+    {
+      "t": 71,
+      "what": "commit",
+      "by": "gut",
+      "hz": 247,
+      "start": 79,
+      "decided": 71,
+      "meant": 0.71
+    },
+    {
+      "t": 73,
+      "what": "hear",
+      "by": "gut",
+      "who": "copper",
+      "at": 70,
+      "heard": 73,
+      "late": -8.94790003549737,
+      "next": 101.3714685805635
+    },
+    {
+      "t": 79,
+      "what": "sound",
+      "by": "gut",
+      "hz": 247,
+      "start": 79,
+      "decided": 71,
+      "meant": 0.71
+    },
+    {
+      "t": 80,
+      "what": "rest",
+      "by": "copper"
+    },
+    {
+      "t": 81,
+      "what": "hear",
+      "by": "copper",
+      "who": "gut",
+      "at": 79,
+      "heard": 81,
+      "late": -6.203172710401702,
+      "next": 99.81296764416258
+    },
+    {
+      "t": 89,
+      "what": "lift",
+      "by": "brush",
+      "fraction": 0.834375
+    },
+    {
+      "t": 93,
+      "what": "commit",
+      "by": "gut",
+      "hz": 165,
+      "start": 101,
+      "decided": 93,
+      "meant": 0.71
+    },
+    {
+      "t": 95,
+      "what": "commit",
+      "by": "copper",
+      "hz": 98,
+      "start": 100,
+      "decided": 95,
+      "meant": 0.52
+    },
+    {
+      "t": 100,
+      "what": "sound",
+      "by": "copper",
+      "hz": 98,
+      "start": 100,
+      "decided": 95,
+      "meant": 0.52
+    },
+    {
+      "t": 101,
+      "what": "sound",
+      "by": "gut",
+      "hz": 165,
+      "start": 101,
+      "decided": 93,
+      "meant": 0.71
+    },
+    {
+      "t": 103,
+      "what": "hear",
+      "by": "copper",
+      "who": "gut",
+      "at": 101,
+      "heard": 103,
+      "late": 1.2741780881688172,
+      "next": 115.42164348534456
+    },
+    {
+      "t": 103,
+      "what": "hear",
+      "by": "gut",
+      "who": "copper",
+      "at": 100,
+      "heard": 103,
+      "late": -1.28879260056949,
+      "next": 124.36956400563243
+    },
+    {
+      "t": 110,
+      "what": "commit",
+      "by": "copper",
+      "hz": 131,
+      "start": 115,
+      "decided": 110,
+      "meant": 0.52
+    },
+    {
+      "t": 115,
+      "what": "sound",
+      "by": "copper",
+      "hz": 131,
+      "start": 115,
+      "decided": 110,
+      "meant": 0.52
+    },
+    {
+      "t": 116,
+      "what": "rest",
+      "by": "gut"
+    },
+    {
+      "t": 117,
+      "what": "catch",
+      "by": "brush",
+      "drag": 0.15519153702708965
+    },
+    {
+      "t": 118,
+      "what": "hear",
+      "by": "gut",
+      "who": "copper",
+      "at": 115,
+      "heard": 118,
+      "late": -9.286208600020881,
+      "next": 146.43054379916668
+    },
+    {
+      "t": 119,
+      "what": "hear",
+      "by": "copper",
+      "who": "brush",
+      "at": 117,
+      "heard": 119,
+      "late": 1.6419007851220417,
+      "next": 131.4874235833404
+    },
+    {
+      "t": 120,
+      "what": "hear",
+      "by": "gut",
+      "who": "brush",
+      "at": 117,
+      "heard": 120,
+      "late": -6.515332687880072,
+      "next": 144.34563733904506
+    },
+    {
+      "t": 123,
+      "what": "catch",
+      "by": "brush",
+      "drag": 0.32990103961960293
+    },
+    {
+      "t": 125,
+      "what": "hear",
+      "by": "copper",
+      "who": "brush",
+      "at": 123,
+      "heard": 125,
+      "late": 7.228141787271298,
+      "next": 132.47705749097466
+    },
+    {
+      "t": 126,
+      "what": "hear",
+      "by": "gut",
+      "who": "brush",
+      "at": 123,
+      "heard": 126,
+      "late": 1.1265311494657126,
+      "next": 144.45586457326345
+    },
+    {
+      "t": 127,
+      "what": "rest",
+      "by": "copper"
+    },
+    {
+      "t": 129,
+      "what": "catch",
+      "by": "brush",
+      "drag": 0.390294414622539
+    },
+    {
+      "t": 131,
+      "what": "hear",
+      "by": "copper",
+      "who": "brush",
+      "at": 129,
+      "heard": 131,
+      "late": -3.463543464799965,
+      "next": 147.91163694453627
+    },
+    {
+      "t": 132,
+      "what": "hear",
+      "by": "gut",
+      "who": "brush",
+      "at": 129,
+      "heard": 132,
+      "late": 7.036756979633022,
+      "next": 145.14379282913788
+    },
+    {
+      "t": 137,
+      "what": "commit",
+      "by": "gut",
+      "hz": 220,
+      "start": 145,
+      "decided": 137,
+      "meant": 0.71
+    },
+    {
+      "t": 143,
+      "what": "commit",
+      "by": "copper",
+      "hz": 147,
+      "start": 148,
+      "decided": 143,
+      "meant": 0.52
+    },
+    {
+      "t": 145,
+      "what": "sound",
+      "by": "gut",
+      "hz": 220,
+      "start": 145,
+      "decided": 137,
+      "meant": 0.71
+    },
+    {
+      "t": 148,
+      "what": "sound",
+      "by": "copper",
+      "hz": 147,
+      "start": 148,
+      "decided": 143,
+      "meant": 0.52
+    },
+    {
+      "t": 164,
+      "what": "lift",
+      "by": "brush",
+      "fraction": 1
+    }
+  ]
+}

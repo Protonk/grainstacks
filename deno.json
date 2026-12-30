@@ -1,0 +1,16 @@
+{
+  "exclude": [".neighbors", "site/studio/vendor"],
+  "lint": { "rules": { "exclude": ["prefer-const"] } },
+  "fmt": {
+    "exclude": ["work", "site/studio/*.json", "site/studio/section.svg"],
+    "lineWidth": 100,
+    "semiColons": false,
+    "singleQuote": true
+  },
+  "tasks": {
+    "test": "deno test tests/studio.js",
+    "guest": "deno run --allow-run=python3 studio/guest.js",
+    "tuning": "deno run studio/tuning.js",
+    "rods": "deno run -W=site/studio/section.svg studio/rods.js"
+  }
+}
