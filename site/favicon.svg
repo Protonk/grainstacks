@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Grainstacks</title>
+  <rect width="32" height="32" rx="6" fill="#518dc0" />
+  <path fill="#df903c" d="M0 21Q15 17 32 22V26Q32 32 26 32H6Q0 32 0 26Z" />
+  <path fill="#593047" d="M9 27 17 22 31 25 24 28 11 29Z" />
+  <path fill="#823a31" d="M10 8 19 6C30 4 33 23 22 26L12 28Z" />
+  <path fill="#bd5728" d="M10 8 19 6Q25 5 28 12L18 15Z" />
+  <path fill="#ffdc66" d="M11 8C23 6 25 27 13 28 1 30-2 10 11 8Z" />
+  <path fill="none" stroke="#d47724" stroke-width="2.1" stroke-linecap="round"
+    d="M6 15C9 7 18 11 18 18 18 27 7 27 7 19 7 14 13 13 13 18" />
+</svg>
