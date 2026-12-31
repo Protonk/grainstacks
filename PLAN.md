@@ -2,6 +2,11 @@
 
 _A plan for the second instrument in Grainstacks_
 
+**30 December 2026.** The flat instrument is now in use. [The instrument book](studio/README.md)
+records the first game, controls and open questions. [The new sittings](site/studio/index.html)
+replace the first edition. The amphitheatre remains a proposal. The account below describes the
+starting point.
+
 Can a musician, trying to deliver a phrase through a painting, change the painter’s mind about where
 to lift the brush? Can the painter, trying to turn the rim of a bale, give the musician enough
 breath to finish the phrase?
@@ -35,7 +40,7 @@ from both players and brush changed it by 5.75. These comparisons need repeating
 changes. They measure image differences, not artistic merit.
 
 - [The drawing](studio/field.js) supplies the painter with positions, colours, directions and
-  lengths. [The sitting](studio/paint.js) carries them out. All 60,331 strokes in II start wiped. At
+  lengths. [The sitting](studio/first.js) carries them out. All 60,331 strokes in II start wiped. At
   loading, the charge already knows the length of the journey.
 - [The hand](site/studio/oil.js) tells the players about a rise in drag. In II, 29,962 of 36,505
   reports came on the first tick of a stroke, when previous drag defaults to zero. The accounts call
@@ -43,8 +48,8 @@ changes. They measure image differences, not artistic merit.
 - [The frame](site/studio/band.js) gets an impulse at the start of every 20 ms block under contact.
   We gave the brush a 50 Hz source. The players get their reports even if the sound could never
   reach them.
-- [The gallery settings](studio/fixtures.js) allow a deposit four ticks of flow. The fastest fresh
-  musical response takes at least seven. A response can affect later work. The painter has no
+- [The gallery settings](studio/first-fixtures.js) allow a deposit four ticks of flow. The fastest
+  fresh musical response takes at least seven. A response can affect later work. The painter has no
   decision to make about waiting for it.
 
 Keep the present instructions as a useful control. Build a second way to arrive at a stroke.

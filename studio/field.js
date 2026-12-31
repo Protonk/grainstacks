@@ -1,4 +1,4 @@
-import { hands } from './fixtures.js'
+import { hands } from './first-fixtures.js'
 import { clamp } from '../site/studio/band.js'
 const { sin, cos, hypot, atan2, PI } = Math
 export function rgb(s) {

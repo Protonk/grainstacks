@@ -8,7 +8,8 @@
     "singleQuote": true
   },
   "tasks": {
-    "test": "deno test tests/studio.js",
+    "test": "deno test tests/studio.js tests/other.js",
+    "bench": "deno run studio/bench.js",
     "guest": "deno run --allow-run=python3 studio/guest.js",
     "tuning": "deno run studio/tuning.js",
     "rods": "deno run -W=site/studio/section.svg studio/rods.js"

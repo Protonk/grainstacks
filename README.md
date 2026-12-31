@@ -33,7 +33,10 @@ profile embedded. The front room uses smaller prints. No painter or musician run
 
 ## Work
 
-[The Other Side and the echoing amphitheatre](PLAN.md) is the plan for the next studio.
+The present paintings were made with **The Other Side**.
+[Play The join](https://protonk.github.io/grainstacks/?touches) or read [the plan](PLAN.md) for the
+later echoing amphitheatre. [The first edition](https://github.com/Protonk/grainstacks/tree/0cf3691)
+remains available.
 
 [The instrument and the language](studio/README.md) · [Three declarations](studio/fixtures.js) ·
 [Pinned sources](studio/revisions) · [Credits and terms](NOTICE.md)
@@ -44,7 +47,7 @@ much less time than a full sitting.
 ```sh
 deno task test
 python3 tests/plates.py
-deno task tuning
+deno task bench
 deno task rods
 deno run -W=work studio/paint.js 1 2 work
 python3 studio/press.py 1 2 work
@@ -56,7 +59,7 @@ republishes them automatically. The scale changes the actual sampling and contac
 can differ from a reduction of the full picture. The plates here used Deno 2.9.10 and Pillow 12.3.0
 on Apple silicon. [Checksums](studio/plates.sha256) cover the published files.
 
-To repeat the exchange with an actual Mode Collapse musician, restore the five research checkouts
-with `sh studio/neighbors.sh` and run `deno task guest` with Python 3.12 or later. A pulso’s motion
-calculation is already here. For browser checks, serve the site on port 8235 instead and run
-`node tests/browser.cjs` with Playwright and its WebKit build installed.
+To repeat the first studio’s exchange with an actual Mode Collapse musician, restore the five
+research checkouts with `sh studio/neighbors.sh` and run `deno task guest` with Python 3.12 or
+later. A pulso’s motion calculation is already here. For browser checks, serve the site on port 8235
+instead and run `node tests/browser.cjs` with Playwright and its WebKit build installed.

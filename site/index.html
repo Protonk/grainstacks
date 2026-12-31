@@ -49,6 +49,10 @@
   </main>
   <footer><a href="https://github.com/Protonk/grainstacks">Grainstacks on GitHub</a></footer>
   <script type="module">
-  if (new URLSearchParams(location.search).has('touches')) import('./studio/touches.js')
+  const invited = new URLSearchParams(location.search).get('touches')
+  if (invited !== null) {
+    if (invited === 'first') import('./studio/touches.js')
+    else import('./studio/other.js')
+  }
   </script>
 </html>

@@ -21,6 +21,9 @@ for work in which:
     oil.thumbnail((1440, 1080), Image.Resampling.LANCZOS)
     oil.save(root / f"{work}.jpg", quality=94, subsampling=0, icc_profile=profile)
     print_plate(root / f"{work}cast.rgb")
+    strips = root / f"{work}strip.rgb"
+    if strips.exists() and strips.stat().st_size == 3 * size[0] * size[1]:
+        print_plate(strips)
     for sample in root.glob(f"{work}-at-*-cast.rgb"):
         if sample.stat().st_size == 3 * size[0] * size[1]:
             print_plate(sample)
