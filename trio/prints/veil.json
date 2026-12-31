@@ -1,0 +1,394 @@
+{
+  "study": {
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    },
+    "size": [
+      1200,
+      900
+    ],
+    "ground": "d9ae78",
+    "ticks": 340000,
+    "charge": 34000000,
+    "turn": 0.39,
+    "relief": 0.042,
+    "layers": [
+      {
+        "name": "wash",
+        "tip": "flake",
+        "pitch": 23,
+        "length": 89,
+        "width": 21,
+        "lean": 0.64,
+        "body": 0.11,
+        "tint": 0.39,
+        "rise": 0.12,
+        "load": 75,
+        "resist": 0.84,
+        "blend": 0.26,
+        "dishes": [
+          [
+            "fff5bc",
+            0.16
+          ],
+          [
+            "f3b894",
+            0.14
+          ],
+          [
+            "9dced9",
+            0.12
+          ],
+          [
+            "fff6db",
+            0.19
+          ],
+          [
+            "67769a",
+            0.08
+          ]
+        ]
+      },
+      {
+        "name": "glints",
+        "tip": "thread",
+        "pitch": 35,
+        "length": 51,
+        "width": 2.5,
+        "lean": 0.58,
+        "offset": 1,
+        "body": 0.12,
+        "tint": 0.43,
+        "rise": 0.12,
+        "load": 31,
+        "resist": 0.71,
+        "blend": 0.21,
+        "dishes": [
+          [
+            "ffffca",
+            0.29
+          ],
+          [
+            "ffc468",
+            0.22
+          ],
+          [
+            "67c3bc",
+            0.16
+          ],
+          [
+            "59487f",
+            0.25
+          ]
+        ]
+      }
+    ]
+  },
+  "scale": 2.4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "94bdd9eb5a1af4678d113679f82537f89d0ee72b0b359641d430ddeea26baa01",
+  "cloth": "9ff883c64a8b6fca5398076c6fee6993b891e215ed88c8e4b14eb7358e9017e7",
+  "drawing": "0cb1cf0c95567e099c77197db2ffc94d2cf66d9196c00f9a5d3695b761548f75",
+  "under": {
+    "height": "1a8c2febc4f2608e425c179a61fb99ea480b46bbb9aad2a586349122846e868a",
+    "colour": "6302c8aab0f6997e095ae502afb246bc5dfde835ab9eb62268294ce652ed5b95",
+    "time": 110484
+  },
+  "proposals": "ca3a75dad111687995d0f568b113f6abb9739f589053020234dd9bed75e9bb8a",
+  "turned": 5170,
+  "shortened": 1232,
+  "lifts": 19,
+  "groups": [
+    {
+      "name": "broken-blue",
+      "first": 1,
+      "start": 0,
+      "distance": 17286.96359659751,
+      "loaded": 896311.7599333415,
+      "last": 56,
+      "end": 4627
+    },
+    {
+      "name": "sky",
+      "first": 57,
+      "start": 4627,
+      "distance": 19741.81806461831,
+      "loaded": 1901138.1406410735,
+      "last": 71,
+      "end": 9644
+    },
+    {
+      "name": "broken-air",
+      "first": 72,
+      "start": 9644,
+      "distance": 40662.639469961956,
+      "loaded": 1047550.9838962364,
+      "last": 692,
+      "end": 23218
+    },
+    {
+      "name": "high-air",
+      "first": 693,
+      "start": 23218,
+      "distance": 5188.187686292521,
+      "loaded": 194257.71431872156,
+      "last": 708,
+      "end": 24602
+    },
+    {
+      "name": "hills",
+      "first": 709,
+      "start": 24602,
+      "distance": 19730.145846586645,
+      "loaded": 1749327.9129567933,
+      "last": 738,
+      "end": 29701
+    },
+    {
+      "name": "swaths",
+      "first": 739,
+      "start": 29701,
+      "distance": 62861.99361075397,
+      "loaded": 4652877.018781448,
+      "last": 786,
+      "end": 45679
+    },
+    {
+      "name": "cut-straw",
+      "first": 787,
+      "start": 45679,
+      "distance": 53341.3546820973,
+      "loaded": 2838108.563928226,
+      "last": 1939,
+      "end": 65341
+    },
+    {
+      "name": "stubble",
+      "first": 1940,
+      "start": 65341,
+      "distance": 3792.7180517798333,
+      "loaded": 298313.40273606963,
+      "last": 2095,
+      "end": 67150
+    },
+    {
+      "name": "orchard",
+      "first": 2096,
+      "start": 67150,
+      "distance": 683.3536436099714,
+      "loaded": 10120.99993054755,
+      "last": 2107,
+      "end": 67387
+    },
+    {
+      "name": "orchard-leaves",
+      "first": 2108,
+      "start": 67387,
+      "distance": 6424.204644043483,
+      "loaded": 670691.4411993343,
+      "last": 2497,
+      "end": 71130
+    },
+    {
+      "name": "grove",
+      "first": 2498,
+      "start": 71130,
+      "distance": 5539.588769464042,
+      "loaded": 47536.14038943499,
+      "last": 2545,
+      "end": 72780
+    },
+    {
+      "name": "grove-leaves",
+      "first": 2546,
+      "start": 72780,
+      "distance": 30299.582857154786,
+      "loaded": 2595364.7560832724,
+      "last": 3842,
+      "end": 87493
+    },
+    {
+      "name": "grass",
+      "first": 3843,
+      "start": 87493,
+      "distance": 857.5998839848353,
+      "loaded": 19022.884590372443,
+      "last": 3858,
+      "end": 87798
+    },
+    {
+      "name": "wall",
+      "first": 3859,
+      "start": 87798,
+      "distance": 2569.286054683247,
+      "loaded": 95583.72721654549,
+      "last": 3869,
+      "end": 88500
+    },
+    {
+      "name": "hedge",
+      "first": 3870,
+      "start": 88500,
+      "distance": 3062.8613473708124,
+      "loaded": 118040.8782896474,
+      "last": 4023,
+      "end": 90106
+    },
+    {
+      "name": "shadow",
+      "first": 4024,
+      "start": 90106,
+      "distance": 6236.918066498303,
+      "loaded": 318698.6427606903,
+      "last": 4101,
+      "end": 92091
+    },
+    {
+      "name": "flank",
+      "first": 4102,
+      "start": 92091,
+      "distance": 4726.581788015656,
+      "loaded": 287939.22932058945,
+      "last": 4134,
+      "end": 93449
+    },
+    {
+      "name": "bound hay",
+      "first": 4135,
+      "start": 93449,
+      "distance": 8882.407071238136,
+      "loaded": 153068.29030993953,
+      "last": 4369,
+      "end": 96966
+    },
+    {
+      "name": "sunlit end",
+      "first": 4370,
+      "start": 96966,
+      "distance": 6399.8233769379,
+      "loaded": 379573.820467446,
+      "last": 4397,
+      "end": 98721
+    },
+    {
+      "name": "folds",
+      "first": 4398,
+      "start": 98721,
+      "distance": 25663.810869785724,
+      "loaded": 363282.32752596214,
+      "last": 5079,
+      "end": 108888
+    },
+    {
+      "name": "straw",
+      "first": 5080,
+      "start": 108888,
+      "distance": 1583.5481022766896,
+      "loaded": 16882.145556367934,
+      "last": 5106,
+      "end": 109433
+    },
+    {
+      "name": "pulls",
+      "first": 5107,
+      "start": 109433,
+      "distance": 1595.020517259385,
+      "loaded": 22550.209593348205,
+      "last": 5127,
+      "end": 109946
+    },
+    {
+      "name": "sun stalks",
+      "first": 5128,
+      "start": 109946,
+      "distance": 1199.5769077189652,
+      "loaded": 6844.86516071856,
+      "last": 5170,
+      "end": 110484
+    },
+    {
+      "name": "wash",
+      "first": 5171,
+      "start": 110484,
+      "distance": 97447.54488643906,
+      "loaded": 1700304.1068689264,
+      "last": 6722,
+      "end": 143387
+    },
+    {
+      "name": "glints",
+      "first": 6723,
+      "start": 143387,
+      "distance": 62242.485613102355,
+      "loaded": 91889.31488094479,
+      "last": 8365,
+      "end": 168012
+    }
+  ],
+  "finish": 168012,
+  "balance": {
+    "loaded": 20475279.277335998,
+    "deposited": 3864400.7294073054,
+    "picked": 240285.54141506332,
+    "wasted": 16851109.67671288,
+    "dips": 8365,
+    "wipes": 8364,
+    "passes": 8365,
+    "surface": 3589906.6466826713,
+    "pores": {
+      "cols": 480,
+      "rows": 360,
+      "capacity": 51446.51687504296,
+      "inside": 34208.54242916806,
+      "wet": 0.42585298835242136,
+      "drawn": 68950.11434286562,
+      "returned": 34741.57191362272,
+      "blocked": 7955740
+    },
+    "held": 54.41245858113254,
+    "onCloth": 3624115.1891118395,
+    "transferError": -0.0011195973493158817,
+    "error": -0.0009473045356571674
+  },
+  "height": "ab1c4a564362cd737d76f887559f3e14029c82c767e3a13d239222a8aebf4bc7",
+  "colour": "efdf998af790f3a0a4c1de1dc1d6538f78d3038026eee9178003ee85cd3d847f",
+  "oil": "c92460ed0c301403b3eb40fb5c9f2a854299cece930c2810928f2bd2a7214f5e",
+  "files": [
+    {
+      "name": "veil.png",
+      "bytes": 528393,
+      "sha256": "2d431d2fa0134a33de1996bf4ea223a0abf376b188183febdc05cbbd52524e98"
+    },
+    {
+      "name": "veil-large.png",
+      "bytes": 2431721,
+      "sha256": "b2d503f3ccbbe0d8edae82dd43752ae77a3216a04f22fb9e235537b8e24c1aad"
+    },
+    {
+      "name": "veil-inside.png",
+      "bytes": 172365,
+      "sha256": "6ead3de8eda19d2118000f9931858b30dd3d7669da0524131eb180c4ff26e2fd"
+    },
+    {
+      "name": "veil-cast.png",
+      "bytes": 390087,
+      "sha256": "4a46f5a6e64626e8f125c0c8056251e9abc9b5b8ea4f0b25345a8d10563b3503"
+    },
+    {
+      "name": "veil-colour.png",
+      "bytes": 456621,
+      "sha256": "57ab1cf0b0df7310902928c3b4c562b0011ed20b4afd3a5e861d00d5dad7f7e7"
+    },
+    {
+      "name": "veil-strips.png",
+      "bytes": 394503,
+      "sha256": "a3de1cf192389e14edcd91578d08ebb8069d7169594fb267112aca5260107aea"
+    }
+  ]
+}

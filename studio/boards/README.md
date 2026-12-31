@@ -1,4 +1,72 @@
-# One field
+# Three sittings
+
+[See the three oils](../../trio/README.md) · [Open the accounts](../../trio/key.md)
+
+Deno 2.9.10 on Apple silicon made the saved prints. From the root of the `storyboards` branch, try
+
+```sh
+deno task trio
+deno task trio work/quick proof flat
+deno task trio work/move fine broken shift
+deno task sheet
+deno task follow broken 15755
+deno task check-trio
+```
+
+The first command paints all three into `work/trio/`. The next two print selections. Use a fresh
+folder below `work/` to keep a trial. The three [print sizes](#print-sizes) change how many tufts
+meet the cloth. The last command runs the tests and replays the four fine sittings, both guides in
+both positions and one pass. It compares every saved byte using `diff` and `cmp`. For a quick test
+use `deno task check-boards`.
+
+To work offline, take just this directory. From inside it run
+
+```sh
+deno test --no-config --cached-only
+deno run --no-config --cached-only -W=work trio.js work/oils fine veil broken flat shift
+deno run --no-config --cached-only -W=work sheet.js
+deno run --no-config --cached-only follow.js broken 15755
+```
+
+## Where to put the brush
+
+1. In [orders.js](orders.js) choose the tools. The [meadow](meadow.js) and [bales](bales.js) make
+   the drawing decisions for each sitting. Try giving `flat` a lighter `turn`. Keep its dips and
+   relief fixed.
+2. The [sheet](current.js) has 34 centres. Partial circles share the [same three taps](#three-taps).
+   We taper the openings, give the distant crests more weight and compress the sum where several
+   meet. The relief is sampled a drawing unit apart, interpolated and added to the weave. Four local
+   slopes give a direction along the rings. Crossings and level places give a weaker turn. Long
+   lines yield less. The field knows the size of the drawing and where we hung it.
+3. The [travelling strokes](runs.js) follow arcs about those centres. Positive numbers in a row give
+   lengths, negative numbers leave rests. Try moving one rest. At each new stroke the
+   [hand](painting.js) looks at exposed colour under the middle and both tips. A jump above 23
+   levels in any channel can shorten and narrow the path. It mixes a new dip with the colour it saw.
+   A rise in drag during the stroke can still lift the brush.
+   [Follow one](../../trio/pass-15755.json).
+4. For another subject, pass `paint` a study and a function that calls
+   `put(points, colour, width, options)` for each movement. Name each passage with `options.group`.
+   A travelling layer with `before` runs just before the named passage. List them in order. The hand
+   returns to the drawing after each. Unscheduled layers go last. `mixDip` can choose a new colour,
+   width and load at the dip. `move` translates the rings. `hang` prints a finished sitting.
+
+## The weave
+
+Each [opening](membrane.js) spans 2.5 drawing units. These are chosen settings for a picture. A
+short repeat varies the room available from gap to gap. Any tuft touching the opening can take up
+some of its damp colour, even in the same pass. Dampness eases drag. Some of the new paint goes
+below the surface. An existing ridge narrows access, closing it at height 4.2. Lifting the ridge can
+open it again. The mobile fraction decays with a time constant of 280 ticks. Dry paint stays in the
+weave. The two colours have separate records.
+
+The cloth holds the surface plus the contents of the openings. The account compares that total to
+deposits less pickup and to the load less waste and the last brush. The
+[inside print](../../trio/key.md#inside-the-cloth) shows a pixel per opening. Its opacity is one
+minus the exponential of negative three times the fraction filled. To replay on sealed cloth with
+the very same movements, use `compare: true`. To let the painter choose again on sealed cloth, omit
+`linen` from the study and leave `compare` off. These are different tests.
+
+## Earlier work
 
 Print a storyboard from the [drawing](land.js), the [roll](hay.js) and one
 [order of work](field.js). With Deno 2.9.10, from the root of the `storyboards` branch, run

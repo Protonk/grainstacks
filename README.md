@@ -1,7 +1,16 @@
 # Grainstacks
 
-**Storyboards** · [Above the field](review/sky/README.md) · [One field](review/README.md) ·
-[Print it yourself](studio/boards/)
+## Storyboards
+
+[**Three sittings**](trio/README.md) · [Inside the cloth](trio/key.md#inside-the-cloth) ·
+[Print the trio](studio/boards/) · [Two skies](review/sky/) · [The foot of the roll](review/)
+
+| [Milk](trio/prints/veil-large.png) | [The turn](trio/prints/broken-large.png) | [The long way home](trio/prints/flat-large.png) |
+| --- | --- | --- |
+| [![First sitting](trio/prints/veil.png)](trio/prints/veil-large.png) | [![Second sitting](trio/prints/broken.png)](trio/prints/broken-large.png) | [![Third sitting](trio/prints/flat.png)](trio/prints/flat-large.png) |
+
+The brush follows interrupted rings across sky, field and straw. At a change of colour it
+can shorten the stroke. A little of each dip can find its way into the weave.
 
 ## The first edition
 

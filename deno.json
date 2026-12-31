@@ -14,6 +14,7 @@
     "sky": "deno run -W=work studio/boards/sky.js",
     "field": "deno run -W=work studio/boards/field.js",
     "crossing": "deno run -W=work studio/boards/crossing.js",
+    "check-trio": "deno task check-boards && deno task trio work/check-trio fine veil broken flat shift && diff -rq trio/prints work/check-trio && deno task sheet work/check-sheet && diff -rq trio/sheet work/check-sheet && deno task follow broken 15755 > work/check-pass.json && cmp trio/pass-15755.json work/check-pass.json",
     "check-boards": "deno lint studio/boards && deno test studio/boards",
     "test": "deno test tests/studio.js",
     "guest": "deno run --allow-run=python3 studio/guest.js",
