@@ -1,5 +1,7 @@
+import { linen } from './membrane.js'
+
 // How to spend the same allowance on each visit to the field.
-const seat = { size: [1200, 900], ground: 'd9ae78', ticks: 340000, charge: 34000000 }
+const seat = { linen, size: [1200, 900], ground: 'd9ae78', ticks: 340000, charge: 34000000 }
 export const orders = {
   veil: {
     ...seat,

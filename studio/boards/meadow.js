@@ -23,7 +23,7 @@ export function meadow(put, hand) {
         lay(mix(c, 'd4d4e9', .21), touch ? .84 : 1, touch ? 1.13 : .86)
       }
     } else if (g.endsWith('-leaves')) {
-      if (wide && w < 6.8) return
+      if (wide && w < 6.4) return
       if (thin && w < 5.9) return
       const tint = thin ? '98ab7c' : wide ? '294537' : '708449'
       lay(mix(c, tint, thin ? .18 : .05), thin ? 1.23 : wide ? 1.76 : .86, thin ? .57 : .98)
@@ -47,4 +47,11 @@ export function meadow(put, hand) {
       lay(c, wide ? 1.12 : 1, thin ? .74 : 1)
     }
   }, broken)
+  // A broad return to the low spray. Leave the notch beneath it open.
+  if (wide) {
+    const twig = { group: 'grove return', load: 45, body: .78 }
+    put([[815, 441, .18], [831, 443, .73], [851, 435, 1], [863, 439, .51]], '305046', 17, twig)
+    put([[836, 447, .42], [849, 438, .93], [851, 423, .06]], '70884a', 15, twig)
+    put([[812, 433, .7], [823, 427, .8], [825, 416, .32]], '6c8753', 13, twig)
+  }
 }

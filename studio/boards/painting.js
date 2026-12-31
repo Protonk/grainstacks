@@ -1,6 +1,7 @@
 // The drawing proposes a route and a dip. The support can turn the hand.
 // The long runs crossing the drawing take their colours from the paint.
 import { balance, cloth, print, stroke } from './brush.js'
+import { inside, stretch } from './membrane.js'
 import { current } from './current.js'
 import { runs } from './runs.js'
 import { mix } from './drawing.js'
@@ -68,13 +69,19 @@ function answer(a, pass, hand, put) {
     load: hand.load,
     pressure: hand.pressure ?? .9,
     rise: hand.rise,
-  })
+  }, { proposed: points, tips: [l, c, r], jump, shorten, base })
   return shorten
 }
 
-export function paint(study, draw, scale = 1, move = [0, 0], mixDip = null) {
+export function paint(
+  study,
+  draw,
+  scale = 1,
+  { move = [0, 0], mixDip, compare = false, observe } = {},
+) {
   const { size: [w, h], ground, relief, turn, layers } = study
   const a = cloth(w, h, scale, ground), fabric = current(w, h, ...move)
+  if (study.linen) stretch(a, study.linen)
   const source = createHash('sha256'), routes = createHash('sha256')
   const groups = []
   for (let y = 0; y < a.h; y++) {
@@ -83,8 +90,11 @@ export function paint(study, draw, scale = 1, move = [0, 0], mixDip = null) {
     }
   }
   const clothHash = hash(a.tooth)
+  // The control borrows all the choices, including the instant of each lift.
+  const control = compare && cloth(w, h, scale, ground)
+  if (control) control.tooth.set(a.tooth)
   let group, shortened = 0, turned = 0, lifts = 0
-  function put(points, colour, width, opts) {
+  function put(points, colour, width, opts, reading) {
     if (!opts.group) throw Error('Name the passage')
     if (!group || group.name !== opts.group) {
       group = {
@@ -97,7 +107,20 @@ export function paint(study, draw, scale = 1, move = [0, 0], mixDip = null) {
       groups.push(group)
     }
     const load = a.account.loaded
-    const r = stroke(a, points, colour, width, opts)
+    const drawn = a.pores?.drawn, returned = a.pores?.returned
+    const r = stroke(a, points, colour, width, observe ? { ...opts, trace: true } : opts)
+    if (observe) {
+      const weave = a.pores &&
+        { drawn: a.pores.drawn - drawn, returned: a.pores.returned - returned }
+      observe({ ...r, points, colour, width, opts, reading, weave })
+    }
+    if (control) {
+      const liftAt = r.reason === 'resistance' ? r.distance : Infinity
+      const other = stroke(control, points, colour, width, { ...opts, liftAt })
+      if (r.distance !== other.distance || r.end !== other.end || r.reason !== other.reason) {
+        throw Error('Sealed brush lost the movement at pass ' + r.id)
+      }
+    }
     if (r.reason === 'resistance') lifts++
     group.distance += r.distance
     group.last = r.id
@@ -150,7 +173,7 @@ export function paint(study, draw, scale = 1, move = [0, 0], mixDip = null) {
     height: hash(a.z),
     colour: hash(a.rgb),
   }
-  return { a, account }
+  return { a, account, control }
 }
 
 // Lighting and reduction see only the finished painting.
@@ -161,10 +184,31 @@ export function hang(dir, name, painting, factor, extras = false) {
   const save = (label, rgb, n) => {
     const bytes = reduce(rgb, w, h, n)
     files.push(write(dir, name + label + '.png', png(bytes, w / n, h / n)))
+    return bytes
   }
   const oil = print(a)
-  save('', oil, factor)
+  const small = save('', oil, factor)
+  if (painting.control) {
+    const other = print(painting.control), sealed = save('-sealed', other, factor)
+    let sum = 0, peak = 0
+    for (let i = 0; i < small.length; i++) {
+      const change = Math.abs(small[i] - sealed[i])
+      sum += change
+      peak = Math.max(peak, change)
+    }
+    account.sealed = {
+      finish: painting.control.time,
+      balance: balance(painting.control),
+      oil: hash(other),
+      meanAbsoluteChange: sum / small.length,
+      peakChange: peak,
+    }
+  }
   if (factor >= 2) save('-large', oil, factor / 2)
+  if (extras && a.pores) {
+    const p = a.pores
+    files.push(write(dir, name + '-inside.png', png(inside(p), p.cols, p.rows)))
+  }
   if (extras) {
     for (const view of ['cast', 'colour', 'strips']) save('-' + view, print(a, view), factor)
   }

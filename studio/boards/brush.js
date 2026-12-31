@@ -1,3 +1,5 @@
+import { feel, sink, stores } from './membrane.js'
+
 // Distances in drawing units. Volume in height × square drawing units.
 // RGB describes the exposed surface, not buried layers of pigment.
 const unit = (x) => Math.max(0, Math.min(1, x))
@@ -43,9 +45,12 @@ export function cloth(width, height, scale = 1, ground = 'd9ae78') {
 export function balance(a) {
   const { loaded, deposited, picked, wasted } = a.account
   const held = a.brush?.tufts.reduce((s, q) => s + q.m, 0) ?? 0
-  const onCloth = a.z.reduce((s, v) => s + v, 0) / (a.scale ** 2)
+  const surface = a.z.reduce((s, v) => s + v, 0) / (a.scale ** 2)
+  const pores = a.pores && stores(a)
+  const onCloth = surface + (pores?.inside ?? 0)
   return {
     ...a.account,
+    ...(pores ? { surface, pores } : {}),
     held,
     onCloth,
     transferError: deposited - picked - onCloth,
@@ -111,8 +116,11 @@ function touch(a, q, i, push, body) {
   const { z, tooth, rgb, when, account, scale } = a
   const s2 = scale * scale, old = z[i], relief = old + tooth[i]
   const force = unit(push * q.flex + Math.min(.16, old * .075) + tooth[i] * 2.4 - .08)
-  const resistance = force * (.14 + Math.abs(tooth[i]) * 1.45 + 1.45 * old / (3 + old))
-  if (force <= 0) return resistance
+  if (force <= 0) return 0
+  const contact = a.pores && feel(a, q, i, old, force)
+  const damp = contact?.damp ?? 0
+  const resistance = (1 - .1 * damp) * force *
+    (.14 + Math.abs(tooth[i]) * 1.45 + 1.45 * old / (3 + old))
   const pick = old > 0
     ? Math.min(.24 * old, Math.exp((when[i] - a.time) / 85) * force * (.045 + .074 * relief))
     : 0
@@ -128,8 +136,9 @@ function touch(a, q, i, push, body) {
   // Flux falls with charge per unit tuft width. No target length in the valve.
   const line = q.m * a.brush.tufts.length / a.brush.width
   const give = Math.min(q.m * s2, force * body * .73 * Math.min(1, line / 9))
+  const left = contact ? sink(a, q, contact, give) : give
   if (give > 0) {
-    const f = 1 - Math.exp(-3.45 * give)
+    const f = 1 - Math.exp(-3.45 * left)
     rgb[k] += (q.r - rgb[k]) * f
     rgb[k + 1] += (q.g - rgb[k + 1]) * f
     rgb[k + 2] += (q.b - rgb[k + 2]) * f
@@ -137,7 +146,7 @@ function touch(a, q, i, push, body) {
     account.deposited += give / s2
     when[i] = a.time
   }
-  z[i] = old - pick + give
+  z[i] = old - pick + left
   return resistance
 }
 
@@ -201,6 +210,8 @@ export function follow(a, points, options = {}) {
     mark = account.deposited
     lifted = account.picked
     a.time++
+    // A sealed control may borrow the other brush’s lift at this reading.
+    if (options.liftAt !== undefined) return distance >= options.liftAt
     return change !== null && change >= rise
   }
   let next = step

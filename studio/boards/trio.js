@@ -3,7 +3,7 @@ import { orders } from './orders.js'
 import { meadow } from './meadow.js'
 import { bale } from './bales.js'
 
-export function visit(name, scale) {
+export function visit(name, scale, observe) {
   const hand = name === 'shift' ? 'broken' : name
   if (!Object.hasOwn(orders, hand)) throw Error('Unknown sitting')
   return paint(
@@ -13,7 +13,7 @@ export function visit(name, scale) {
       bale(put, hand)
     },
     scale,
-    name === 'shift' ? [98, -44] : [0, 0],
+    { move: name === 'shift' ? [98, -44] : [0, 0], compare: name === 'broken', observe },
   )
 }
 

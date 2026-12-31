@@ -33,7 +33,7 @@ function line(put) {
 
 Deno.test('a colour change checks the brush, leaving the sheet and intended movements alone', () => {
   const dark = paint(study, line).account
-  const pale = paint(study, line, 1, [0, 0], (_c, w, o) => ['fffdf9', w, o]).account
+  const pale = paint(study, line, 1, { mixDip: (_c, w, o) => ['fffdf9', w, o] }).account
   for (const key of ['cloth', 'drawing', 'field', 'proposals']) equal(dark[key], pale[key])
   ok(dark.shortened > pale.shortened)
   ok(dark.groups[1].distance < pale.groups[1].distance)
@@ -43,7 +43,7 @@ Deno.test('a colour change checks the brush, leaving the sheet and intended move
 })
 
 Deno.test('moving the support changes contact before a crossing and preserves the drawing', () => {
-  const a = paint(study, line).account, b = paint(study, line, 1, [16, -7]).account
+  const a = paint(study, line).account, b = paint(study, line, 1, { move: [16, -7] }).account
   equal(a.drawing, b.drawing)
   notEqual(a.field, b.field)
   notEqual(a.cloth, b.cloth)
