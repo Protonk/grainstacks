@@ -20,7 +20,7 @@ function touch(draw, c, w, x, y, dx, dy, bow = 0, body = 1) {
   draw(c, w, points, body)
 }
 
-function sky(put) {
+export function sky(put) {
   const wash = brush(put, 'sky', 1800)
   for (let y = -20; y <= 545; y += 22) {
     const c = y < 275
@@ -582,8 +582,8 @@ function hedge(put, x, y, w, dy) {
   }
 }
 
-export function land(put) {
-  sky(put)
+export function land(put, air = sky) {
+  air(put, sky)
   hills(put)
   field(put)
   grove(put, orchard, copses, true)

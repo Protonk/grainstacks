@@ -14,8 +14,9 @@ export const order = {
   returns: { '01': 'rest', '02': 'complete', '03': 'feel' },
 }
 
-export function before(scale, study = order) {
+export function before(scale, study = order, air, prepare) {
   const a = cloth(...study.drawing, scale, study.ground)
+  prepare?.(a)
   const passages = []
   function put(points, hex, width, opts) {
     const { group } = opts
@@ -32,7 +33,7 @@ export function before(scale, study = order) {
     part.loaded += a.account.loaded - load
     part.drawn += r.distance
   }
-  land(put)
+  land(put, air)
   hay(put)
   const requests = []
   wisp((points, hex, width, opts) => requests.push({ points, hex, width, opts }))

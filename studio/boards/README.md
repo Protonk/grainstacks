@@ -5,6 +5,7 @@ Print a storyboard from the [drawing](land.js), the [roll](hay.js) and one
 
 ```sh
 deno task field
+deno task sky
 deno task crossing
 deno task check-boards
 ```
@@ -15,11 +16,12 @@ copy this folder alone and run these commands from inside the copy.
 
 ```sh
 deno run -W=work field.js
+deno run -W=work sky.js
 deno run -W=work crossing.js
 deno test
 ```
 
-All three work offline. The new painter has no dependencies on the gallery, the players, a random
+All four work offline. The new painter has no dependencies on the gallery, the players, a random
 sequence or a reference image. The first studio keeps its original instruments.
 
 ## Make a change
@@ -62,6 +64,43 @@ The optional `raw` adds all four unreduced views and the thickness files under `
 extra views are for 02 at viewing size. Each pass here starts with a clean brush. Most of the loaded
 paint goes in the rag. To keep the paint across a change of colour, try `carry: true` with the same
 brush width. For the costs and limits see below.
+
+## Try a different sky
+
+```sh
+deno task sky
+deno task sky work/compare fine 04 05 06
+deno task sky work/quick proof 05
+```
+
+The first command prints the whole study into `work/sky/`. To work with this folder alone, run
+`deno run -W=work sky.js` here. The same folder, scale and selection arguments work. Use a fresh
+output folder for each trial. The last run replaces `sky.json` there.
+
+- Keep the resting hand from 01. In [air.js](air.js) adjust a lift in `washes` or leave a space
+  among the letters in a group. These are the short movements of 04, 05 and 06. The painter still
+  makes the long, low passes that carry the light into the hills.
+- In [ripple.js](ripple.js) move a centre, change the spread or omit a fan. The measured profile is
+  linear between samples. Two copies add their heights to the woven ground before any paint goes
+  down. They fade from y = 220 to 296 on the 1200 × 900 drawing. This changes contact, pickup,
+  deposit and the slope under the lamp.
+- In [sky.js](sky.js) change one gain at a time. Zero gives the plain weave. The light trial uses
+  0.005 units of relief per millimetre of water. The accent uses four times that. For the same paths
+  over the light relief, leave `steer` off as in `cloth`. For the original sweeps on the stronger
+  relief use `sweep`.
+- With `steer` on, take the slope across one brush width at the middle knot of each short upper
+  stroke. Rotate the whole gesture there towards the nearer direction along the contour. A slope of
+  1/1150 in model height per drawing unit gets the whole turn. Smaller slopes get a fraction. Ease
+  out between y = 164 and 244. A broad wash always follows the original instruction. The two
+  centres, gain and response are choices of the painter. The water measurement supplies the spacing
+  and heights of the rings.
+
+Each record gives the sky passages, time, paint account, full oil and thickness hashes. `strips`
+covers the top 204 rows of the small print in flat colours. The two controls print this upper part
+in oil, unlit colour and white cast. The grey guide shows just the added profile at 14 grey levels
+per millimetre, with rest at 128. Compare the `protected` hashes at like scales. One covers the full
+width from drawing y = 340 down. The other starts at (780, 300) above the tallest tree. Both are
+taken from the full oil after painting. No part of a previous image is pasted into the new field.
 
 ## Three taps
 
