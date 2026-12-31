@@ -33,6 +33,8 @@ profile embedded. The front room uses smaller prints. No painter or musician run
 
 ## Work
 
+[The Other Side and the echoing amphitheatre](PLAN.md) is the plan for the next studio.
+
 [The instrument and the language](studio/README.md) · [Three declarations](studio/fixtures.js) ·
 [Pinned sources](studio/revisions) · [Credits and terms](NOTICE.md)
 
