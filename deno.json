@@ -8,6 +8,8 @@
     "singleQuote": true
   },
   "tasks": {
+    "trio": "deno run -W=work studio/boards/trio.js",
+    "sheet": "deno run -W=work studio/boards/sheet.js",
     "sky": "deno run -W=work studio/boards/sky.js",
     "field": "deno run -W=work studio/boards/field.js",
     "crossing": "deno run -W=work studio/boards/crossing.js",
