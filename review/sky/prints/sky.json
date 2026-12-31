@@ -1,0 +1,535 @@
+{
+  "size": "fine",
+  "width": 2880,
+  "height": 2160,
+  "hand": "01",
+  "fans": [
+    {
+      "x": 240,
+      "y": -120,
+      "reach": 294,
+      "strength": 1
+    },
+    {
+      "x": 1050,
+      "y": -170,
+      "reach": 341,
+      "strength": 0.8
+    }
+  ],
+  "guide": {
+    "name": "guide.png",
+    "bytes": 26619,
+    "sha256": "f655ba579383e8aa89f07948f03e3c30760f5f4bd15cb0055ef2dde2791d19b9"
+  },
+  "records": [
+    {
+      "name": "01",
+      "instruction": {
+        "short": false,
+        "gain": 0,
+        "steer": false
+      },
+      "sky": [
+        {
+          "group": "sky",
+          "first": 1,
+          "start": 0,
+          "loaded": 3831751.2912145723,
+          "drawn": 34218.11387348461,
+          "last": 26,
+          "until": 8696
+        },
+        {
+          "group": "high-air",
+          "first": 27,
+          "start": 8696,
+          "loaded": 657466.6221755147,
+          "drawn": 14006.290298440726,
+          "last": 66,
+          "until": 12415
+        }
+      ],
+      "finish": 128481,
+      "balance": {
+        "loaded": 19258224.585245147,
+        "deposited": 5417797.584416908,
+        "picked": 205807.18429417838,
+        "wasted": 14045110.407331983,
+        "dips": 7444,
+        "wipes": 7443,
+        "passes": 7443,
+        "held": 1123.7777777777778,
+        "onCloth": 5211990.411896083,
+        "transferError": -0.011773352511227131,
+        "error": -0.011760695837438107
+      },
+      "oil": "05d198e446a29c80a2538916762625778e929f7f2758c424bdc7914d6a004a3a",
+      "paint": "1363f4aa031f88b1c94cd5c885ab417bfa86fb9e4daa5f756d625edb58409100",
+      "strips": "0f68074a0e4028379389c1fd5e45303e3e3328d129d43a593d38817a34f512ef",
+      "protected": {
+        "below340": "9fec776a02fa2ca4ffaac5fa4bc9e3a36b5ccca884a02a9ac102d01256fc6f3a",
+        "rightOf780Below300": "75bab0150105cfb4bd6533de1e309c1c4efbdbf9774ccdfe893e60177d08d762"
+      },
+      "files": [
+        {
+          "name": "01.png",
+          "bytes": 553168,
+          "sha256": "7b9d412f284636d9b99c91089aab7460d921b66558201622b53b744a67b8dc29"
+        },
+        {
+          "name": "01-large.png",
+          "bytes": 2546138,
+          "sha256": "83dda7480708b4ba3df5eaa511a97da77f29fc5c2e6e283668f791873ad6455c"
+        },
+        {
+          "name": "01-sky.png",
+          "bytes": 124055,
+          "sha256": "68d75492acba010d978b0629f3e9d758f3b3fa619b85b86c61606c07a6d1f216"
+        },
+        {
+          "name": "01-cast.png",
+          "bytes": 116138,
+          "sha256": "d8cd034435d188b24b6896cc026e5750d1d9846389af7d0d44a5ff2247bd0194"
+        },
+        {
+          "name": "01-colour.png",
+          "bytes": 76939,
+          "sha256": "15265a6f5f429479ca8d08e411e03d87a2ff11bb9dd9b0700353040e4bedf2ab"
+        }
+      ]
+    },
+    {
+      "name": "04",
+      "instruction": {
+        "short": true,
+        "gain": 0,
+        "steer": false
+      },
+      "sky": [
+        {
+          "group": "broken-blue",
+          "first": 1,
+          "start": 0,
+          "loaded": 1042222.9766666637,
+          "drawn": 17286.96359659751,
+          "last": 56,
+          "until": 4627
+        },
+        {
+          "group": "sky",
+          "first": 57,
+          "start": 4627,
+          "loaded": 2210625.744931482,
+          "drawn": 19741.818064618306,
+          "last": 71,
+          "until": 9644
+        },
+        {
+          "group": "broken-air",
+          "first": 72,
+          "start": 9644,
+          "loaded": 916007.4598399908,
+          "drawn": 40662.63946996196,
+          "last": 692,
+          "until": 23218
+        },
+        {
+          "group": "high-air",
+          "first": 693,
+          "start": 23218,
+          "loaded": 169920.84096917463,
+          "drawn": 5188.187686292521,
+          "last": 708,
+          "until": 24602
+        }
+      ],
+      "finish": 140668,
+      "balance": {
+        "loaded": 19107783.69426214,
+        "deposited": 5350462.996747342,
+        "picked": 226451.79173152545,
+        "wasted": 13982648.711413173,
+        "dips": 8086,
+        "wipes": 8085,
+        "passes": 8085,
+        "held": 1123.7777777777778,
+        "onCloth": 5124011.219432526,
+        "transferError": -0.014416709542274475,
+        "error": -0.014361337758600712
+      },
+      "oil": "91873454cb97a238ed32029faf8b96157a9b88b2f3d609ed0c5e67d87bd97f1e",
+      "paint": "953a614bfcf4de476bb1278c71939ccdbb32cac6d1ba7b52f0b3db7ae886f73d",
+      "strips": "39241905d309392cf0c4d2ce1da53278f6e2318f7fbf94c6876212a643f277fc",
+      "protected": {
+        "below340": "9fec776a02fa2ca4ffaac5fa4bc9e3a36b5ccca884a02a9ac102d01256fc6f3a",
+        "rightOf780Below300": "75bab0150105cfb4bd6533de1e309c1c4efbdbf9774ccdfe893e60177d08d762"
+      },
+      "files": [
+        {
+          "name": "04.png",
+          "bytes": 603114,
+          "sha256": "e3fbc0fef3249f68d85d7c6a1ab7f2a2c5e7a24d055b4ad5281e5aeece6245a6"
+        },
+        {
+          "name": "04-large.png",
+          "bytes": 2709207,
+          "sha256": "0985c1785ba708ef7d92b2428158dce9f207cdfdacc694dc50733a903f22a686"
+        },
+        {
+          "name": "04-sky.png",
+          "bytes": 173987,
+          "sha256": "cf2053c82e965a44912a27dc4889a2f49a676f21b92a07e7e726440461c77c6f"
+        },
+        {
+          "name": "04-cast.png",
+          "bytes": 144597,
+          "sha256": "a79b1d1160882c4c9fc85a429db96d651a4821508d036a8cc6f6f92a5240095f"
+        },
+        {
+          "name": "04-colour.png",
+          "bytes": 126995,
+          "sha256": "4478836fd7e1b2d9c35306ca42cb1718b71e82f7b781233ee2abf6f53d3fac8c"
+        }
+      ]
+    },
+    {
+      "name": "05",
+      "instruction": {
+        "short": true,
+        "gain": 0.005,
+        "steer": true
+      },
+      "sky": [
+        {
+          "group": "broken-blue",
+          "first": 1,
+          "start": 0,
+          "loaded": 1042222.9766666637,
+          "drawn": 17286.96359659751,
+          "last": 56,
+          "until": 4627
+        },
+        {
+          "group": "sky",
+          "first": 57,
+          "start": 4627,
+          "loaded": 2210625.744931482,
+          "drawn": 19741.818064618306,
+          "last": 71,
+          "until": 9644
+        },
+        {
+          "group": "broken-air",
+          "first": 72,
+          "start": 9644,
+          "loaded": 916007.4598399908,
+          "drawn": 40662.63946996195,
+          "last": 692,
+          "until": 23218
+        },
+        {
+          "group": "high-air",
+          "first": 693,
+          "start": 23218,
+          "loaded": 169920.84096917463,
+          "drawn": 5188.187686292521,
+          "last": 708,
+          "until": 24602
+        }
+      ],
+      "finish": 140668,
+      "balance": {
+        "loaded": 19107783.69426214,
+        "deposited": 5350853.924967543,
+        "picked": 223776.83428025764,
+        "wasted": 13979582.825741626,
+        "dips": 8086,
+        "wipes": 8085,
+        "passes": 8085,
+        "held": 1123.7777777777778,
+        "onCloth": 5127077.105274444,
+        "transferError": -0.014587159268558025,
+        "error": -0.014531709253787994
+      },
+      "oil": "e6f6293c9c5c6fdfe46fae06b02df24d0cb77f28eae1f61d8e01e3b320c29917",
+      "paint": "3acf77c8cd1076eb717e7a8cbe85ac5b278b0c3eec1e2ce1e78ad21312c806dd",
+      "strips": "a4f6f59c595ad6c1ac470d11b62b5366cc4627ed1cc6070d939affd9b6440b6f",
+      "protected": {
+        "below340": "9fec776a02fa2ca4ffaac5fa4bc9e3a36b5ccca884a02a9ac102d01256fc6f3a",
+        "rightOf780Below300": "75bab0150105cfb4bd6533de1e309c1c4efbdbf9774ccdfe893e60177d08d762"
+      },
+      "files": [
+        {
+          "name": "05.png",
+          "bytes": 605124,
+          "sha256": "ad4b5b014d551e744ef267792bef0b8c601a1aa55aeebcbcd59daf20651db1ea"
+        },
+        {
+          "name": "05-large.png",
+          "bytes": 2715956,
+          "sha256": "97cea8f03b39d4e80f9043a812b55ccd5975b8d31a6e12323ef9c22838764355"
+        },
+        {
+          "name": "05-sky.png",
+          "bytes": 175998,
+          "sha256": "869193b69985c60d48d15e9403630a91b3faa482a24fc3c37ff2dfaf4778072b"
+        },
+        {
+          "name": "05-cast.png",
+          "bytes": 144663,
+          "sha256": "64f6635f6a7fc0063f0441cc1267fa192cca82c09f86e629eba9a847d0e4cc60"
+        },
+        {
+          "name": "05-colour.png",
+          "bytes": 130324,
+          "sha256": "819caf49e8220fd7b7732e6b33a5b0ec7bf80042814665069ab0350e4972fa3b"
+        }
+      ]
+    },
+    {
+      "name": "06",
+      "instruction": {
+        "short": true,
+        "gain": 0.02,
+        "steer": true
+      },
+      "sky": [
+        {
+          "group": "broken-blue",
+          "first": 1,
+          "start": 0,
+          "loaded": 1042222.9766666637,
+          "drawn": 17286.96359659751,
+          "last": 56,
+          "until": 4627
+        },
+        {
+          "group": "sky",
+          "first": 57,
+          "start": 4627,
+          "loaded": 2210625.744931482,
+          "drawn": 19741.818064618306,
+          "last": 71,
+          "until": 9644
+        },
+        {
+          "group": "broken-air",
+          "first": 72,
+          "start": 9644,
+          "loaded": 916007.4598399908,
+          "drawn": 40662.63946996195,
+          "last": 692,
+          "until": 23218
+        },
+        {
+          "group": "high-air",
+          "first": 693,
+          "start": 23218,
+          "loaded": 169920.84096917463,
+          "drawn": 5188.187686292521,
+          "last": 708,
+          "until": 24602
+        }
+      ],
+      "finish": 140668,
+      "balance": {
+        "loaded": 19107783.69426214,
+        "deposited": 5346423.69788357,
+        "picked": 219896.53367798644,
+        "wasted": 13980132.752227245,
+        "dips": 8086,
+        "wipes": 8085,
+        "passes": 8085,
+        "held": 1123.7777777777778,
+        "onCloth": 5126527.1797747435,
+        "transferError": -0.01556916069239378,
+        "error": -0.015517626889050007
+      },
+      "oil": "a7a54d473b44a942607c0b7304d430511c5cef087a38f6ba953e7a3edfc2a6e3",
+      "paint": "3edf4ea34d375826faaf803d05214929f03116545dc0b46b4d545d3005e58da5",
+      "strips": "cddd73b00653594cd5bc22191082cec398e5d35e4b893340ae118d4db971fbf4",
+      "protected": {
+        "below340": "9fec776a02fa2ca4ffaac5fa4bc9e3a36b5ccca884a02a9ac102d01256fc6f3a",
+        "rightOf780Below300": "75bab0150105cfb4bd6533de1e309c1c4efbdbf9774ccdfe893e60177d08d762"
+      },
+      "files": [
+        {
+          "name": "06.png",
+          "bytes": 610123,
+          "sha256": "f791abd0559b95b47ca5eaa387715d37fa28782e9bd95837c2d1dc42e47cc65d"
+        },
+        {
+          "name": "06-large.png",
+          "bytes": 2731368,
+          "sha256": "5bfe9cf6af6873e2158f192013da5b1b32026177c52a43d7d2418d2ceb26327a"
+        },
+        {
+          "name": "06-sky.png",
+          "bytes": 180941,
+          "sha256": "26faffc8946acedb9b6075c5a254ad117ce2f27e2464f1f65eb6bf254b259737"
+        },
+        {
+          "name": "06-cast.png",
+          "bytes": 144706,
+          "sha256": "4163fc146bc3f8508e565f059af0e55ef8ff4730008cfe5f0fc2272456fcb331"
+        },
+        {
+          "name": "06-colour.png",
+          "bytes": 139858,
+          "sha256": "94b9512f36de1c4ed1b9d0b1a1a74c9f9d6a2a867bd6fc9f4d1c6b3efc159821"
+        }
+      ]
+    },
+    {
+      "name": "cloth",
+      "instruction": {
+        "short": true,
+        "gain": 0.005,
+        "steer": false
+      },
+      "sky": [
+        {
+          "group": "broken-blue",
+          "first": 1,
+          "start": 0,
+          "loaded": 1042222.9766666637,
+          "drawn": 17286.96359659751,
+          "last": 56,
+          "until": 4627
+        },
+        {
+          "group": "sky",
+          "first": 57,
+          "start": 4627,
+          "loaded": 2210625.744931482,
+          "drawn": 19741.818064618306,
+          "last": 71,
+          "until": 9644
+        },
+        {
+          "group": "broken-air",
+          "first": 72,
+          "start": 9644,
+          "loaded": 916007.4598399908,
+          "drawn": 40662.63946996196,
+          "last": 692,
+          "until": 23218
+        },
+        {
+          "group": "high-air",
+          "first": 693,
+          "start": 23218,
+          "loaded": 169920.84096917463,
+          "drawn": 5188.187686292521,
+          "last": 708,
+          "until": 24602
+        }
+      ],
+      "finish": 140668,
+      "balance": {
+        "loaded": 19107783.69426214,
+        "deposited": 5351273.916808463,
+        "picked": 226472.37501683927,
+        "wasted": 13981858.374636851,
+        "dips": 8086,
+        "wipes": 8085,
+        "passes": 8085,
+        "held": 1123.7777777777778,
+        "onCloth": 5124801.556382711,
+        "transferError": -0.014591087587177753,
+        "error": -0.014535200782120228
+      },
+      "oil": "e4c0e401c3d696d51dfdcfc099cc56b609793aa627c4e7fa5ef51a18043bff3a",
+      "paint": "a7eabc1fc21fdab2f4b4319a5c51b3cb8dc1b87b02fa239a016eab519ce9d871",
+      "strips": "39241905d309392cf0c4d2ce1da53278f6e2318f7fbf94c6876212a643f277fc",
+      "protected": {
+        "below340": "9fec776a02fa2ca4ffaac5fa4bc9e3a36b5ccca884a02a9ac102d01256fc6f3a",
+        "rightOf780Below300": "75bab0150105cfb4bd6533de1e309c1c4efbdbf9774ccdfe893e60177d08d762"
+      },
+      "files": [
+        {
+          "name": "cloth-sky.png",
+          "bytes": 173805,
+          "sha256": "155e7b49d43c1150e81018e50379f640586e192d68e3695e2fafe57cf8514e3b"
+        },
+        {
+          "name": "cloth-cast.png",
+          "bytes": 144555,
+          "sha256": "d2b9466a8d33e637197d10963a4bc152d1436be08bbbbd62eeeec5c23fa01946"
+        },
+        {
+          "name": "cloth-colour.png",
+          "bytes": 126943,
+          "sha256": "d06e306cf7b5361facc0399538ed415f293064f2e915a785f1c634b2cfe37a3f"
+        }
+      ]
+    },
+    {
+      "name": "sweep",
+      "instruction": {
+        "short": false,
+        "gain": 0.02,
+        "steer": false
+      },
+      "sky": [
+        {
+          "group": "sky",
+          "first": 1,
+          "start": 0,
+          "loaded": 3831751.2912145723,
+          "drawn": 34218.11387348461,
+          "last": 26,
+          "until": 8696
+        },
+        {
+          "group": "high-air",
+          "first": 27,
+          "start": 8696,
+          "loaded": 657466.6221755147,
+          "drawn": 14006.290298440726,
+          "last": 66,
+          "until": 12415
+        }
+      ],
+      "finish": 128481,
+      "balance": {
+        "loaded": 19258224.585245147,
+        "deposited": 5410987.124080899,
+        "picked": 205621.77589495946,
+        "wasted": 14051735.459262222,
+        "dips": 7444,
+        "wipes": 7443,
+        "passes": 7443,
+        "held": 1123.7777777777778,
+        "onCloth": 5205365.360433371,
+        "transferError": -0.012247431091964245,
+        "error": -0.012228223495185375
+      },
+      "oil": "7d28ab6c5886626e0dc29089de655f76530fe907884c0d95eb6ba8af28397918",
+      "paint": "46fe70c5008f77826643502e9a4af17a915b397dd3d28f23e7f8dcee40982aee",
+      "strips": "0f68074a0e4028379389c1fd5e45303e3e3328d129d43a593d38817a34f512ef",
+      "protected": {
+        "below340": "9fec776a02fa2ca4ffaac5fa4bc9e3a36b5ccca884a02a9ac102d01256fc6f3a",
+        "rightOf780Below300": "75bab0150105cfb4bd6533de1e309c1c4efbdbf9774ccdfe893e60177d08d762"
+      },
+      "files": [
+        {
+          "name": "sweep-sky.png",
+          "bytes": 123449,
+          "sha256": "44b94d1e56b7288c985b7b4b6d90f66a48d3465f1ceeaeda9c8f574d95b708bf"
+        },
+        {
+          "name": "sweep-cast.png",
+          "bytes": 115271,
+          "sha256": "85b303d0629ecd92b7450096e3c31eb79dbed1350527d80b310d7ce91a88e684"
+        },
+        {
+          "name": "sweep-colour.png",
+          "bytes": 77628,
+          "sha256": "faf8bbf76e4eac7edfc4e70df8538e962730cc7bff92dbccf65c4d6e06136be1"
+        }
+      ]
+    }
+  ]
+}
