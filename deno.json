@@ -8,6 +8,8 @@
     "singleQuote": true
   },
   "tasks": {
+    "crossing": "deno run -W=work studio/boards/crossing.js",
+    "check-boards": "deno lint studio/boards && deno test studio/boards",
     "test": "deno test tests/studio.js",
     "guest": "deno run --allow-run=python3 studio/guest.js",
     "tuning": "deno run studio/tuning.js",
