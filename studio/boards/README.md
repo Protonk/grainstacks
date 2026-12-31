@@ -1,19 +1,72 @@
-# A brush on its own
+# One field
 
-Cross a ridge of fresh blue with one dip of yellow. What might make the hand lift? Try the
-[two movements](crossing.js) with Deno 2.9.10 from the root of this first-edition branch.
+Print a storyboard from the [drawing](land.js), the [roll](hay.js) and one
+[order of work](field.js). With Deno 2.9.10, from the root of the `storyboards` branch, run
 
 ```sh
+deno task field
 deno task crossing
 deno task check-boards
 ```
 
-Look in `work/crossing/`. The command replaces files of the same names. Pass another folder under
-`work/` to keep a trial. In isolation, copy just this directory, change into it and use
-`deno run -W=work crossing.js` and `deno test`. No downloads or music. All example prints use a
-fixed cloth. The gallery and the first studio keep their old instruments.
+The pictures and accounts land in `work/field/` and `work/crossing/`. The commands replace files of
+the same names. Give a fresh directory under `work/` to keep an experiment. For a separate studio
+copy this folder alone and run these commands from inside the copy.
 
-## Two movements
+```sh
+deno run -W=work field.js
+deno run -W=work crossing.js
+deno test
+```
+
+All three work offline. The new painter has no dependencies on the gallery, the players, a random
+sequence or a reference image. The first studio keeps its original instruments.
+
+## Make a change
+
+- In [land.js](land.js), find `boughs`. Change the first 311 to 299 to raise the highest spray in
+  the right grove. The first pair gives the root, the next the tip. Run
+  `deno task field work/taller`. Compare the sky over the trees and check the three details against
+  the earlier prints. The taller spray takes 27 more ticks here.
+- In [hay.js](hay.js), follow `shadow`, `side`, `sunlight` and `loose`. In the lettered rows of a
+  sheaf a run of one colour gives a longer stroke. A space leaves a gap. To change the last stroke
+  alone, edit `wisp` at the end.
+- In [field.js](field.js), `before` draws the field and roll, wipes and takes the last dip. `answer`
+  copies that wet state for each return. Try resting, completing the wisp or lifting on a rise in
+  resistance. All three pay for the same dip and 32 ticks. A return that would overrun its time
+  fails. Keep the rise fixed when comparing changes to the drawing.
+- In `field.json`, `passages` gives the pass numbers, clock, charge and travel for each group.
+  `last` gives the interpolated route, width, colour and load. Under `returns` look for the reading
+  at each advance, the balance, the printed files and the hashes of full oil and height.
+
+## Print sizes
+
+```sh
+deno task field work/rough coarse
+deno task field work/trial proof
+deno task field work/full fine raw
+```
+
+| Cloth          |     Samples | Samples across one viewing pixel |
+| -------------- | ----------: | -------------------------------: |
+| coarse         |   720 × 540 |                                1 |
+| proof          | 1440 × 1080 |                                2 |
+| fine (default) | 2880 × 2160 |                                4 |
+
+Open `01.png`, `02.png` and `03.png` first. All three sizes give 720 × 540 prints. The two finer
+ones also give 1440 × 1080 prints. Reduction averages light. The detail always shows one sample per
+pixel. `window` gives its left, top, width and height in samples. A new sitting at a coarser scale
+can change the decision to lift. The tests keep an example.
+
+The optional `raw` adds all four unreduced views and the thickness files under `raw/`. Otherwise the
+extra views are for 02 at viewing size. Each pass here starts with a clean brush. Most of the loaded
+paint goes in the rag. To keep the paint across a change of colour, try `carry: true` with the same
+brush width. For the costs and limits see below.
+
+## The crossing
+
+Cross a ridge of fresh blue with one dip of yellow. What might make the hand lift? Try the
+[two movements](crossing.js). Open the three oils in `work/crossing/` first.
 
 1. Lay the blue. Wipe. Charge a brush with yellow and save the wet cloth and loaded brush together.
    Make the entire crossing in one copy. In the other, lift after the first rise in mean resistance

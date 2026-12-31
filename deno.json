@@ -8,6 +8,7 @@
     "singleQuote": true
   },
   "tasks": {
+    "field": "deno run -W=work studio/boards/field.js",
     "crossing": "deno run -W=work studio/boards/crossing.js",
     "check-boards": "deno lint studio/boards && deno test studio/boards",
     "test": "deno test tests/studio.js",
