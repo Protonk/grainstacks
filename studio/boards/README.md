@@ -63,6 +63,32 @@ extra views are for 02 at viewing size. Each pass here starts with a clean brush
 paint goes in the rag. To keep the paint across a change of colour, try `carry: true` with the same
 brush width. For the costs and limits see below.
 
+## Three taps
+
+The painter keeps [97 readings](taps.json) from the
+[Freeboard pool](https://github.com/Protonk/a-pulso/blob/2239b991c8f7af1a910caec4abedae03af1c4b65/site/freeboard/fluid.js#L210-L245).
+You only need the other checkout to repeat the measurement. Set `A_PULSO` to its local path at the
+revision in [studio/revisions](../revisions). From the Grainstacks root, run
+
+```sh
+mkdir -p work
+deno run --no-remote -R="$A_PULSO" studio/boards/sample.js "$A_PULSO" > work/taps.json
+cmp work/taps.json studio/boards/taps.json
+```
+
+[The sampler](sample.js) checks the four local modules before starting the pool at rest. Press and
+release at (5, 2.5) metres before steps 0, 18 and 36. After 54 steps at 120 Hz, sample the height
+above or below 1.12 m on 64 bearings every 25 mm out to 2.4 m. The readings are closer together than
+the grid cells. Freeboard interpolates. Average around each circle and round to the nearest
+micrometre. That discards the differences between directions.
+
+The
+[generated arithmetic](https://github.com/Protonk/a-pulso/blob/2239b991c8f7af1a910caec4abedae03af1c4b65/examples/EmitWater.lean)
+in Freeboard includes the isolated mixing step and work of a push. The rings are a measurement of a
+numerical run. Turning this reading into [relief on cloth](ripple.js) is a drawing choice. The pool
+stays in its own checkout. Its [MIT notice](../../site/studio/vendor/LICENSE) is also in the first
+studio.
+
 ## The crossing
 
 Cross a ridge of fresh blue with one dip of yellow. What might make the hand lift? Try the
