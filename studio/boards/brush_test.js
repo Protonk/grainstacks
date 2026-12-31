@@ -72,3 +72,13 @@ Deno.test('redipping keeps paint, wiping discards it, and neither is free', () =
   throws(() => wait(a, -2))
   throws(() => follow(a, [[1, 1], [3, 1]]))
 })
+
+Deno.test('only a positive load on the cloth counts as contact', () => {
+  throws(() => cloth(-40, -40, -1))
+  throws(() => cloth(40, 40, 1, 'blue'))
+  const a = cloth(40, 40)
+  dip(a, '018580', 8, 20)
+  const { log } = follow(a, [[5, 20], [32, 20]], { pressure: .01, trace: true })
+  ok(log.some((row) => row.contact < row.swept))
+  equal(a.z.filter((z) => z > 0).length, log.reduce((sum, row) => sum + row.contact, 0))
+})

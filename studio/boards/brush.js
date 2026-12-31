@@ -4,7 +4,10 @@ const unit = (x) => Math.max(0, Math.min(1, x))
 const swatch = (h) => [16, 8, 0].map((k) => (parseInt(h, 16) >> k) & 255)
 export function cloth(width, height, scale = 1, ground = 'd9ae78') {
   const w = Math.round(width * scale), h = Math.round(height * scale)
-  if (!(w > 0 && h > 0 && Number.isFinite(scale))) throw Error('Invalid support')
+  if (
+    !(w > 0 && h > 0 && [width, height, scale].every((v) => Number.isFinite(v) && v > 0) &&
+      /^[0-9a-f]{6}$/i.test(ground))
+  ) throw Error('Invalid support')
   const n = w * h,
     z = new Float32Array(n),
     tooth = new Float32Array(n),
@@ -153,7 +156,10 @@ function sweep(a, h, x, y, width, dx, dy) {
     const i = ix + w * iy
     if (owner[i] === h.id) continue
     owner[i] = h.id
-    h.drag += touch(a, q, i, h.pressure, h.body)
+    const resistance = touch(a, q, i, h.pressure, h.body)
+    h.swept++
+    if (resistance === 0) continue
+    h.drag += resistance
     h.count++
   }
 }
@@ -168,7 +174,7 @@ export function follow(a, points, options = {}) {
     ![step, body, pressure].every((v) => Number.isFinite(v) && v > 0) || !(rise > 0)
   ) throw Error('Check brush and movement')
   const { brush, scale, account } = a
-  const h = { id: ++account.passes, body, pressure, count: 0, drag: 0 }
+  const h = { id: ++account.passes, body, pressure, count: 0, swept: 0, drag: 0 }
   a.colours.push(brush.colour)
   const start = a.time, log = [], span = brush.width * scale
   let distance = 0, prevX, prevY, previous, stopped = false
@@ -182,6 +188,7 @@ export function follow(a, points, options = {}) {
         x,
         y,
         travel: distance,
+        swept: h.swept,
         contact: h.count,
         drag,
         change,
@@ -190,7 +197,7 @@ export function follow(a, points, options = {}) {
       })
     }
     previous = drag
-    h.drag = h.count = 0
+    h.drag = h.count = h.swept = 0
     mark = account.deposited
     lifted = account.picked
     a.time++
