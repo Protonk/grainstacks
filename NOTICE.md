@@ -3,29 +3,17 @@
 The Grainstacks studio and viewer code are offered under [GPL version 3 or later](LICENSE). The
 licence applies to code. No separate licence is granted here for the paintings, casts or prose.
 
-[Revisions](studio/revisions) records each default branch tip fetched on 30 December 2026. Each line
-pairs a full commit with the repository it came from. The ignored research directory is disposable.
-Only one upstream source file ships verbatim.
+- **A pulso**, Adam Hyland, MIT. The painter uses [97 measurements](studio/boards/taps.json) of a
+  pool in the [pinned revision](studio/revisions). The [sampler](studio/boards/sample.js) can repeat
+  the measurement from a local checkout. The [MIT notice](studio/a-pulso.LICENSE) is included here.
+- The [looking books](site/studio/sources.html) identify the paintings and reproductions consulted
+  in the early studies. All the pictures in this gallery are original outputs of the Grainstacks
+  studio. The gallery serves its own images and uses system fonts.
+- The
+  [first edition](https://github.com/Protonk/grainstacks/blob/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f/NOTICE.md)
+  and
+  [the following edition](https://github.com/Protonk/grainstacks/blob/165988394ab6c82fb99f3e066fef9167ed96d0ac/NOTICE.md)
+  retain their own notices with their sources.
 
-- **A pulso**, Adam Hyland, MIT. [motion.js](site/studio/vendor/motion.js) is the unchanged
-  generated file from upstream site/motion.js. Its
-  [copyright and permission notice](site/studio/vendor/LICENSE) accompanies it. The restore script
-  checks both byte for byte.
-- **Mode Collapse**, Sage Ross / ragesoss, GPL-3.0-or-later for code. [band.js](site/studio/band.js)
-  adapts the phase correction and tempo relaxation of ambient/musician.py, simplified and rewritten
-  in JS on 30 December 2026. [The guest](studio/guest.py) imports the upstream Python implementation
-  from a separate pinned checkout. Only a parameter preset and code are used, with our own notes and
-  chords. The upstream tunes, recording collections, web runtimes and their separate licences do not
-  accompany this project.
-- **Red Sky** provided examples of a studio, proofs, looking and a division of labour. No general
-  permission assumed. No code or images copied.
-- **Rounded Oscillators** (code GPL-3.0-or-later, waltz CC BY 4.0) and **Gimme Something with a
-  Beat** (code GPL v3, original figures, text and audio CC BY 4.0) were reading visits. We use no
-  files or music from them.
-- The Ugly Duckling String Band documentation, artist reproductions, catalogues and papers are
-  linked in the [looking books](site/studio/sources.html). All pictures in the gallery and the early
-  proofs are original outputs of this instrument. No third-party audio, fonts, painting
-  reproductions or catalogue images are served.
-
-The optional test and printing tools run outside the site. No browser, Deno, Python or Pillow
+The optional printing and test tools run outside the site. No browser, Deno, Python or Playwright
 distribution is included.

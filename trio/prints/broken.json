@@ -1,0 +1,430 @@
+{
+  "study": {
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    },
+    "size": [
+      1200,
+      900
+    ],
+    "ground": "d9ae78",
+    "ticks": 340000,
+    "charge": 34000000,
+    "turn": 0.66,
+    "relief": 0.074,
+    "layers": [
+      {
+        "name": "knots",
+        "tip": "bud",
+        "pitch": 14.3,
+        "length": 19,
+        "width": 7.9,
+        "lean": 0.87,
+        "body": 0.36,
+        "tint": 0.56,
+        "rise": 0.14,
+        "load": 24,
+        "resist": 0.85,
+        "blend": 0.23,
+        "dishes": [
+          [
+            "fff29d",
+            0.22
+          ],
+          [
+            "a5cbdf",
+            0.18
+          ],
+          [
+            "c87545",
+            0.19
+          ],
+          [
+            "ffe4ab",
+            0.27
+          ],
+          [
+            "8b7fad",
+            0.26
+          ],
+          [
+            "faf4c7",
+            0.19
+          ],
+          [
+            "626e88",
+            0.17
+          ]
+        ]
+      },
+      {
+        "name": "ends",
+        "tip": "thread",
+        "pitch": 26,
+        "length": 24,
+        "width": 3.8,
+        "lean": 1.1,
+        "offset": 3,
+        "body": 0.31,
+        "tint": 0.52,
+        "rise": 0.11,
+        "load": 32,
+        "resist": 0.62,
+        "blend": 0.21,
+        "dishes": [
+          [
+            "fff9b8",
+            0.34
+          ],
+          [
+            "eb8865",
+            0.3
+          ],
+          [
+            "9dcef2",
+            0.28
+          ],
+          [
+            "773f52",
+            0.23
+          ],
+          [
+            "ffe1b4",
+            0.22
+          ]
+        ]
+      }
+    ]
+  },
+  "scale": 2.4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "94bdd9eb5a1af4678d113679f82537f89d0ee72b0b359641d430ddeea26baa01",
+  "cloth": "9e220f52f096d5a13cd2769ae316e52d53e0a284571d89ad24f423b7cf0e6756",
+  "drawing": "fffbb34d3abfb97c5a6ecd0b59c0a29227fa9677f9aee499f40720dcd4e09c3a",
+  "under": {
+    "height": "2b86028170c989efcf64adac18a30913c2c397d263c3015a7816a02233ffb660",
+    "colour": "6ecd5cd8f72e1b7a59ddb5b8eb39d512e9c6814f1a2335597173f7f77a3b6c50",
+    "time": 189254
+  },
+  "proposals": "aaab0e42d07e9d0ba9e58583679fb4dfe846c85cc9c9fea0df41c9dde2a53660",
+  "turned": 12853,
+  "shortened": 6292,
+  "lifts": 107,
+  "groups": [
+    {
+      "name": "broken-blue",
+      "first": 1,
+      "start": 0,
+      "distance": 17286.963596597514,
+      "loaded": 1042222.9766666637,
+      "last": 56,
+      "end": 4627
+    },
+    {
+      "name": "sky",
+      "first": 57,
+      "start": 4627,
+      "distance": 19741.818064618303,
+      "loaded": 2210625.744931482,
+      "last": 71,
+      "end": 9644
+    },
+    {
+      "name": "broken-air",
+      "first": 72,
+      "start": 9644,
+      "distance": 40662.63946996195,
+      "loaded": 769419.916002369,
+      "last": 692,
+      "end": 23218
+    },
+    {
+      "name": "high-air",
+      "first": 693,
+      "start": 23218,
+      "distance": 5188.187686292521,
+      "loaded": 142920.07947253622,
+      "last": 708,
+      "end": 24602
+    },
+    {
+      "name": "hills",
+      "first": 709,
+      "start": 24602,
+      "distance": 19730.145846586645,
+      "loaded": 1749327.9129567952,
+      "last": 738,
+      "end": 29701
+    },
+    {
+      "name": "swaths",
+      "first": 739,
+      "start": 29701,
+      "distance": 62861.993610753976,
+      "loaded": 4652877.01878145,
+      "last": 786,
+      "end": 45679
+    },
+    {
+      "name": "cut-straw",
+      "first": 787,
+      "start": 45679,
+      "distance": 98003.61223172514,
+      "loaded": 2248260.056826977,
+      "last": 3436,
+      "end": 84754
+    },
+    {
+      "name": "stubble",
+      "first": 3437,
+      "start": 84754,
+      "distance": 15081.91173108787,
+      "loaded": 401807.5760809537,
+      "last": 4169,
+      "end": 92565
+    },
+    {
+      "name": "orchard",
+      "first": 4170,
+      "start": 92565,
+      "distance": 683.3536436099716,
+      "loaded": 10120.99993054755,
+      "last": 4181,
+      "end": 92802
+    },
+    {
+      "name": "orchard-leaves",
+      "first": 4182,
+      "start": 92802,
+      "distance": 9039.503171738417,
+      "loaded": 578424.85382686,
+      "last": 4716,
+      "end": 98003
+    },
+    {
+      "name": "grove",
+      "first": 4717,
+      "start": 98003,
+      "distance": 5539.588769464042,
+      "loaded": 47536.14038943499,
+      "last": 4764,
+      "end": 99653
+    },
+    {
+      "name": "grove-leaves",
+      "first": 4765,
+      "start": 99653,
+      "distance": 35226.13489212805,
+      "loaded": 2005458.2515109591,
+      "last": 6350,
+      "end": 117192
+    },
+    {
+      "name": "grass",
+      "first": 6351,
+      "start": 117192,
+      "distance": 857.599883984836,
+      "loaded": 19022.884590357542,
+      "last": 6366,
+      "end": 117497
+    },
+    {
+      "name": "wall",
+      "first": 6367,
+      "start": 117497,
+      "distance": 2569.286054683246,
+      "loaded": 95583.7272165399,
+      "last": 6377,
+      "end": 118199
+    },
+    {
+      "name": "hedge",
+      "first": 6378,
+      "start": 118199,
+      "distance": 3062.861347370813,
+      "loaded": 118040.8782896772,
+      "last": 6531,
+      "end": 119805
+    },
+    {
+      "name": "shadow",
+      "first": 6532,
+      "start": 119805,
+      "distance": 13971.80190027879,
+      "loaded": 282591.05864403583,
+      "last": 7010,
+      "end": 125945
+    },
+    {
+      "name": "flank",
+      "first": 7011,
+      "start": 125945,
+      "distance": 4726.5817880156565,
+      "loaded": 271683.9922782928,
+      "last": 7043,
+      "end": 127303
+    },
+    {
+      "name": "bound hay",
+      "first": 7044,
+      "start": 127303,
+      "distance": 31984.73646386281,
+      "loaded": 294891.09435370564,
+      "last": 8679,
+      "end": 144304
+    },
+    {
+      "name": "sunlit end",
+      "first": 8680,
+      "start": 144304,
+      "distance": 6399.8233769379,
+      "loaded": 365024.0657281913,
+      "last": 8707,
+      "end": 146059
+    },
+    {
+      "name": "folds",
+      "first": 8708,
+      "start": 146059,
+      "distance": 74286.08627949451,
+      "loaded": 626277.9158767909,
+      "last": 12679,
+      "end": 186509
+    },
+    {
+      "name": "sunlit end",
+      "first": 12680,
+      "start": 186509,
+      "distance": 958.5001349074287,
+      "loaded": 15670.767749968916,
+      "last": 12702,
+      "end": 186875
+    },
+    {
+      "name": "straw",
+      "first": 12703,
+      "start": 186875,
+      "distance": 4058.426663260898,
+      "loaded": 16138.611883744597,
+      "last": 12798,
+      "end": 188415
+    },
+    {
+      "name": "twists",
+      "first": 12799,
+      "start": 188415,
+      "distance": 2137.655057740902,
+      "loaded": 8915.518125165254,
+      "last": 12853,
+      "end": 189254
+    },
+    {
+      "name": "knots",
+      "first": 12854,
+      "start": 189254,
+      "distance": 146385.39480260987,
+      "loaded": 1354705.5980209596,
+      "last": 23064,
+      "end": 282146
+    },
+    {
+      "name": "ends",
+      "first": 23065,
+      "start": 282146,
+      "distance": 79512.34875028151,
+      "loaded": 389779.8314021602,
+      "last": 27523,
+      "end": 326792
+    }
+  ],
+  "finish": 326792,
+  "balance": {
+    "loaded": 19717327.471536618,
+    "deposited": 5232100.170028745,
+    "picked": 257489.42880551817,
+    "wasted": 14742629.365682613,
+    "dips": 27523,
+    "wipes": 27522,
+    "passes": 27523,
+    "surface": 4947817.510804752,
+    "pores": {
+      "cols": 480,
+      "rows": 360,
+      "capacity": 51446.51687504296,
+      "inside": 26793.22000465822,
+      "wet": 0.24923858570279006,
+      "drawn": 53094.13718312611,
+      "returned": 26300.91717842409,
+      "blocked": 13398345
+    },
+    "held": 87.36445247968545,
+    "onCloth": 4974610.73080941,
+    "transferError": 0.010413817130029202,
+    "error": 0.010592115111649036
+  },
+  "height": "bccd2376ea746c47013e42e52ac035a7ac2fc7ad5b3cc85ce92ea245e90b4807",
+  "colour": "9ff3891849263d3684b63ac1515a3956fe906c503269f070b30150c120976afd",
+  "sealed": {
+    "finish": 326792,
+    "balance": {
+      "loaded": 19717327.471536618,
+      "deposited": 5235294.907550698,
+      "picked": 233283.8508080629,
+      "wasted": 14715229.050161045,
+      "dips": 27523,
+      "wipes": 27522,
+      "passes": 27523,
+      "held": 87.36445247968545,
+      "onCloth": 5002011.0467511285,
+      "transferError": 0.009991507045924664,
+      "error": 0.010171964764595032
+    },
+    "oil": "3f2232f4685cd5799c63eae5b94536c44e7780c45a73ee5323e11b9b5b94f8f7",
+    "meanAbsoluteChange": 0.22661179698216735,
+    "peakChange": 4
+  },
+  "oil": "64bd635dfb0dbeaa2afe233e5f2f601711a57e58cef1c1eb09889498fdebbc2c",
+  "files": [
+    {
+      "name": "broken.png",
+      "bytes": 695857,
+      "sha256": "5d3439082ef1998b8ac2c96a7b3daedfd65efe1031f8effbab77dfc520e5ca09"
+    },
+    {
+      "name": "broken-sealed.png",
+      "bytes": 695726,
+      "sha256": "118381b24a7bca9dc350f0200a4228c1b4954c2dfcae853de7e5e4e791d41149"
+    },
+    {
+      "name": "broken-large.png",
+      "bytes": 2946757,
+      "sha256": "443601ce008b143fbccc6dd6a2314a323aa105e757a62e6e1ebab073cfadb583"
+    },
+    {
+      "name": "broken-inside.png",
+      "bytes": 174372,
+      "sha256": "4f6c06eb95fbc5f937cddf1aeb2d64ea048e887a75ab4d67fff8b02b2b754a80"
+    },
+    {
+      "name": "broken-cast.png",
+      "bytes": 431891,
+      "sha256": "6cb236ed6736b9b5bc222faf05437b75254dbe5faa32676eb260c5bd2f00a913"
+    },
+    {
+      "name": "broken-colour.png",
+      "bytes": 634623,
+      "sha256": "4bf5b42507813067cdeced7a32e1f90a283c2f7277b1743472e8fa9378a994f8"
+    },
+    {
+      "name": "broken-strips.png",
+      "bytes": 642693,
+      "sha256": "dec3a9bf4bf046755499bedabe53a301bad94bf825f4aa96735da3bde9f512f1"
+    }
+  ]
+}

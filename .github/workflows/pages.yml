@@ -2,7 +2,7 @@ name: Grainstacks
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'tests/**', 'studio/**', 'deno.json', '.github/workflows/pages.yml']
+    paths: ['site/**', 'trio/**', 'README.md', 'tests/**', 'studio/**', 'deno.json', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -14,6 +14,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -23,10 +24,9 @@ jobs:
         with:
           deno-version: v2.9.10
       - run: deno task test
-      - run: sha256sum -c studio/plates.sha256
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: work/pages
 
   deploy:
     needs: build

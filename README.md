@@ -2,64 +2,49 @@
 
 _Three paintings in oil._
 
-[![The long way home](site/plates/3.jpg)](https://protonk.github.io/grainstacks/)
+[![The long way home. A round bale in the light with a low white wall beyond it.](trio/prints/flat-large.png)](https://protonk.github.io/grainstacks/)
 
-[**I · Milk**](site/plates/1oil.jpg) · [**II · The turn**](site/plates/2oil.jpg) ·
-[**III · The long way home**](site/plates/3oil.jpg)
+[**I · Milk**](https://protonk.github.io/grainstacks/look.html?work=1) ·
+[**II · The turn**](https://protonk.github.io/grainstacks/look.html?work=2) ·
+[**III · The long way home**](https://protonk.github.io/grainstacks/look.html?work=3)
 
-One harvested field in the south of France. The place is invented. The oil is simulated. The
-pictures are finished.
-
-## Visit
+One harvested field in the south of France. The place is invented. The oil is simulated.
 
 [Visit Grainstacks](https://protonk.github.io/grainstacks/) ·
-[See the paintings together](https://protonk.github.io/grainstacks/paintings/)
+[See the paintings together](https://protonk.github.io/grainstacks/paintings/) ·
+[Look inside the cloth](https://protonk.github.io/grainstacks/studio/)
 
-For a local visit, serve the site from this checkout.
+## Looking closer
 
-```sh
-python3 -m http.server 8617 --bind 127.0.0.1 --directory site
-```
+Tap a painting to come closer. Drag or pinch. Switch with 1, 2 and 3 to keep the same patch of field
+in view. **Cast** shows the ridges in a raking light. **Oil** brings the colour back. At 1:1 each
+sample of the 2880 × 2160 painting gets one CSS pixel.
 
-[The paintings](http://127.0.0.1:8617/paintings/) ·
-[At the turn](http://127.0.0.1:8617/look.html?work=2) ·
-[Plaster](http://127.0.0.1:8617/look.html?work=2&cast) · [Sittings](http://127.0.0.1:8617/studio/) ·
-[Looking books](http://127.0.0.1:8617/studio/sources.html) ·
-[Touches](http://127.0.0.1:8617/?touches)
+[The three prints](trio/README.md) · [Move the cloth](trio/key.md#move-the-cloth) ·
+[Looking books](https://protonk.github.io/grainstacks/studio/sources.html)
 
-Tap the painting, drag or pinch. Switch with 1, 2 and 3. The centre and enlargement stay put. The
-1:1 view gives each image pixel one CSS pixel. Each plate is a 3600 × 2700 sRGB JPEG with its
-profile embedded. The front room uses smaller prints. No painter or musician runs during a visit.
+## In the studio
 
-## Work
+The painter starts with a drawing and a cloth crossed by broken rings. The brush can turn along the
+rings. A change of colour can shorten a stroke. A ridge can lift the brush.
 
-The present paintings were made with **The Other Side**.
-[Play The join](https://protonk.github.io/grainstacks/?touches) or read [the plan](PLAN.md) for the
-later echoing amphitheatre. [The first edition](https://github.com/Protonk/grainstacks/tree/0cf3691)
-remains available.
+[Print a sitting](studio/boards/) · [Check the gallery](studio/) · [The foot of the roll](review/) ·
+[Two skies](review/sky/) · [Sources and terms](NOTICE.md)
 
-[The instrument and the language](studio/README.md) · [Three declarations](studio/fixtures.js) ·
-[Pinned sources](studio/revisions) · [Credits and terms](NOTICE.md)
-
-Deno 2 runs the studio without packages. Python and Pillow print the plates. A small proof takes
-much less time than a full sitting.
+For a local visit, use Deno 2.9.10 and Python 3 from the repository root.
 
 ```sh
-deno task test
-python3 tests/plates.py
-deno task bench
-deno task rods
-deno run -W=work studio/paint.js 1 2 work
-python3 studio/press.py 1 2 work
+deno task pages
+python3 -m http.server 8617 --bind 127.0.0.1 --directory work/pages
 ```
 
-For the full set use `3 123 work` in both commands. Allow several minutes and several hundred MB of
-scratch space. Inspect the oils and casts in `work/` before reading the JSON accounts. Nothing
-republishes them automatically. The scale changes the actual sampling and contact, so a small proof
-can differ from a reduction of the full picture. The plates here used Deno 2.9.10 and Pillow 12.3.0
-on Apple silicon. [Checksums](studio/plates.sha256) cover the published files.
+[Open the gallery](http://127.0.0.1:8617/)
 
-To repeat the first studio’s exchange with an actual Mode Collapse musician, restore the five
-research checkouts with `sh studio/neighbors.sh` and run `deno task guest` with Python 3.12 or
-later. A pulso’s motion calculation is already here. For browser checks, serve the site on port 8235
-instead and run `node tests/browser.cjs` with Playwright and its WebKit build installed.
+## The first edition
+
+Compare the earlier paintings of the same field.
+[Milk](https://github.com/Protonk/grainstacks/blob/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f/site/plates/1oil.jpg)
+·
+[The turn](https://github.com/Protonk/grainstacks/blob/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f/site/plates/2oil.jpg)
+·
+[The long way home](https://github.com/Protonk/grainstacks/blob/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f/site/plates/3oil.jpg)

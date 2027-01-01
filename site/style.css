@@ -253,3 +253,21 @@ button:disabled {
     font-size: 1rem;
   }
 }
+.stain {
+  max-width: 480px;
+  margin: 0 auto 1.6rem;
+}
+@media (max-width: 480px) {
+  .viewer .bar {
+    justify-content: center;
+    column-gap: 1rem;
+    row-gap: 0;
+  }
+  .viewer .brand {
+    margin-right: auto;
+  }
+  .viewer nav[aria-label="Scale"] {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

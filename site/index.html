@@ -6,13 +6,15 @@
   <meta name="description" content="Three paintings of a remembered field in the south of France.">
   <meta property="og:title" content="Grainstacks">
   <meta property="og:description" content="Three paintings in oil">
-  <meta property="og:image" content="https://protonk.github.io/grainstacks/plates/3.jpg">
+  <meta property="og:image" content="https://protonk.github.io/grainstacks/plates/flat-large.png">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="1080">
   <meta property="og:image:alt"
     content="The long way home. A single round bale in a harvested field.">
   <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
   <header class="bar">
     <h1>Grainstacks</h1>
     <p>Three paintings in oil</p>
@@ -20,7 +22,7 @@
   <main class="gallery">
     <figure class="front">
       <a
-        href="look.html?work=3"><img width="1440" height="1080" src="plates/3.jpg" alt="The sunlit end of a round bale against a blue sky. A low white wall runs under the eucalyptus trees."></a>
+        href="look.html?work=3"><img width="1440" height="1080" src="plates/flat-large.png" srcset="plates/flat.png 720w, plates/flat-large.png 1440w" sizes="min(91vw, 101.33svh)" fetchpriority="high" alt="The sunlit end of a round bale against a blue sky. A low white wall runs under the eucalyptus trees."></a>
       <figcaption>
         <span><span class="label">III</span> <i>The long way home</i></span>
         <nav><a href="paintings/index.html">All three</a><a href="look.html?work=3">Full view</a></nav>
@@ -43,16 +45,9 @@
       <section id="studio">
         <h2>2. Studio</h2>
         <p>A stalk of hay gets smaller as you walk away from it. A brush does not.</p>
-        <nav><a href="studio/index.html">Sittings and casts</a><a href="studio/sources.html">Looking books</a><a href="?touches">Touches</a></nav>
+        <nav><a href="studio/index.html">Sittings and casts</a><a href="studio/sources.html">Looking books</a></nav>
       </section>
     </article>
   </main>
   <footer><a href="https://github.com/Protonk/grainstacks">Grainstacks on GitHub</a></footer>
-  <script type="module">
-  const invited = new URLSearchParams(location.search).get('touches')
-  if (invited !== null) {
-    if (invited === 'first') import('./studio/touches.js')
-    else import('./studio/other.js')
-  }
-  </script>
 </html>

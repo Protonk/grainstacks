@@ -1,17 +1,30 @@
 {
-  "exclude": [".neighbors", "site/studio/vendor"],
-  "lint": { "rules": { "exclude": ["prefer-const"] } },
+  "exclude": [
+    "work"
+  ],
+  "lint": {
+    "rules": {
+      "exclude": [
+        "prefer-const"
+      ]
+    }
+  },
   "fmt": {
-    "exclude": ["work", "site/studio/*.json", "site/studio/section.svg"],
     "lineWidth": 100,
     "semiColons": false,
     "singleQuote": true
   },
   "tasks": {
-    "test": "deno test tests/studio.js tests/other.js",
-    "bench": "deno run studio/bench.js",
-    "guest": "deno run --allow-run=python3 studio/guest.js",
-    "tuning": "deno run studio/tuning.js",
-    "rods": "deno run -W=site/studio/section.svg studio/rods.js"
+    "trio": "deno run -W=work studio/boards/trio.js",
+    "follow": "deno run studio/boards/follow.js",
+    "sheet": "deno run -W=work studio/boards/sheet.js",
+    "sky": "deno run -W=work studio/boards/sky.js",
+    "field": "deno run -W=work studio/boards/field.js",
+    "crossing": "deno run -W=work studio/boards/crossing.js",
+    "check-trio": "deno task check-boards && deno task trio work/check-trio fine veil broken flat shift && diff -rq trio/prints work/check-trio && deno task sheet work/check-sheet && diff -rq trio/sheet work/check-sheet && deno task follow broken 15755 > work/check-pass.json && cmp trio/pass-15755.json work/check-pass.json",
+    "check-boards": "deno lint studio/boards && deno test studio/boards",
+    "plates": "deno run -R=trio/prints -W=site/plates,studio/gallery.sha256 studio/gallery.js",
+    "pages": "deno run -R=site,trio/prints,studio/gallery.sha256,work/pages -W=work/pages studio/pages.js",
+    "test": "deno task check-boards && deno lint studio/gallery.js studio/pages.js site/look.js tests/gallery_test.js && deno task pages && deno test -R=work/pages,trio/prints,README.md,studio tests/gallery_test.js"
   }
 }
