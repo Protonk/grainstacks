@@ -15,6 +15,8 @@ async function visit() {
     const open = (path) => page.goto(new URL(path, url).href)
     const work = page.locator('#work')
     const decoded = async (name, print = name, width = 2880) => {
+      await page.waitForLoadState('load')
+      await page.locator('#work[src]').waitFor()
       await work.evaluate((img) => img.decode())
       assert.equal(await work.getAttribute('src'), 'plates/' + print + '.png')
       assert.equal(await page.locator('#file').getAttribute('href'), 'plates/' + name + '.png')
